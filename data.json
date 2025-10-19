@@ -1,2195 +1,2321 @@
 [
-  {
-    "name": "فروش و بازاریابی",
-    "slug": "sales-and-marketing",
-    "children": [
-      {
-        "name": "کارشناس فروش",
-        "slug": "sales-expert"
-      },
-      {
-        "name": "کارمند فروش",
-        "slug": "sales-employee"
-      },
-      {
-        "name": "بازاریاب و ویزیتور",
-        "slug": "marketer-and-visitor"
-      },
-      {
-        "name": "پروموتر",
-        "slug": "promoter"
-      },
-      {
-        "name": "فروشنده",
-        "slug": "salesperson"
-      },
-      {
-        "name": "مدیر بازاریابی",
-        "slug": "marketing-manager"
-      },
-      {
-        "name": "مدیر فروش",
-        "slug": "sales-manager"
-      },
-      {
-        "name": "فروش و بازاریابی بیمه",
-        "slug": "insurance-sales-and-marketing"
-      },
-      {
-        "name": "نمایندگی بیمه",
-        "slug": "insurance-agency"
-      },
-      {
-        "name": "نماینده علمی فروش",
-        "slug": "medical-sales-representative"
-      },
-      {
-        "name": "کارشناس خدمات پس از فروش",
-        "slug": "after-sales-service-expert"
-      },
-      {
-        "name": "برنامه‌ریزی فروش",
-        "slug": "sales-planning"
-      },
-      {
-        "name": "کارشناس تحقیقات بازار",
-        "slug": "market-research-expert"
-      },
-      {
-        "name": "کارشناس تبلیغات",
-        "slug": "advertising-expert"
-      },
-      {
-        "name": "مرچندایزر",
-        "slug": "merchandiser"
-      },
-      {
-        "name": "مسئول چیدمان",
-        "slug": "arrangement-officer"
-      },
-      {
-        "name": "تحلیلگر بازار",
-        "slug": "market-analyst"
-      },
-      {
-        "name": "مدیر تبلیغات",
-        "slug": "advertising-manager"
-      },
-      {
-        "name": "فروش و بازاریابی کارت تخفیف",
-        "slug": "discount-card-sales-and-marketing"
-      },
-      {
-        "name": "نمایندگی کارت تخفیف",
-        "slug": "discount-card-agency"
-      }
-    ]
-  },
-  {
-    "name": "فنی و مهندسی",
-    "slug": "technical-and-engineering",
-    "children": [
-      {
-        "name": "مهندس مکانیک",
-        "slug": "mechanical-engineer"
-      },
-      {
-        "name": "مهندس صنایع",
-        "slug": "industrial-engineer"
-      },
-      {
-        "name": "مهندس برق و الکترونیک",
-        "slug": "electrical-and-electronic-engineer"
-      },
-      {
-        "name": "تکنسین الکترونیک",
-        "slug": "electronics-technician"
-      },
-      {
-        "name": "تکنسین مکانیک",
-        "slug": "mechanical-technician"
-      },
-      {
-        "name": "مهندس شیمی",
-        "slug": "chemical-engineer"
-      },
-      {
-        "name": "تکنسین فنی",
-        "slug": "technical-technician"
-      },
-      {
-        "name": "مهندس متالورژی",
-        "slug": "metallurgy-engineer"
-      },
-      {
-        "name": "مهندس مواد",
-        "slug": "materials-engineer"
-      },
-      {
-        "name": "مهندس صنایع غذایی",
-        "slug": "food-industry-engineer"
-      },
-      {
-        "name": "تکنسین تاسیسات ساختمان",
-        "slug": "building-installation-technician"
-      },
-      {
-        "name": "مهندس پلیمر و رنگ",
-        "slug": "polymer-and-paint-engineer"
-      },
-      {
-        "name": "طراحی صنعتی",
-        "slug": "industrial-design"
-      },
-      {
-        "name": "نقشه‌کش صنعتی",
-        "slug": "industrial-drafter"
-      },
-      {
-        "name": "مهندس معدن",
-        "slug": "mining-engineer"
-      },
-      {
-        "name": "مهندس پزشکی",
-        "slug": "biomedical-engineer"
-      },
-      {
-        "name": "مهندس اتومکانیک",
-        "slug": "auto-mechanic-engineer"
-      },
-      {
-        "name": "مهندس کشاورزی",
-        "slug": "agricultural-engineer"
-      },
-      {
-        "name": "مهندس نساجی",
-        "slug": "textile-engineer"
-      },
-      {
-        "name": "کارشناس GIS",
-        "slug": "gis-expert"
-      },
-      {
-        "name": "مهندس نفت",
-        "slug": "petroleum-engineer"
-      },
-      {
-        "name": "مهندس هسته‌ای",
-        "slug": "nuclear-engineer"
-      }
-    ]
-  },
-  {
-    "name": "حسابداری و مالی",
-    "slug": "accounting-and-finance",
-    "children": [
-      {
-        "name": "حسابدار",
-        "slug": "accountant"
-      },
-      {
-        "name": "کارمند مالی",
-        "slug": "financial-employee"
-      },
-      {
-        "name": "کمک حسابدار",
-        "slug": "assistant-accountant"
-      },
-      {
-        "name": "حسابدار ارشد",
-        "slug": "senior-accountant"
-      },
-      {
-        "name": "مدیر مالی",
-        "slug": "financial-manager"
-      },
-      {
-        "name": "منشی آشنا به حسابداری",
-        "slug": "secretary-familiar-with-accounting"
-      },
-      {
-        "name": "حسابرس",
-        "slug": "auditor"
-      },
-      {
-        "name": "کارشناس وصول مطالبات",
-        "slug": "debt-collection-expert"
-      },
-      {
-        "name": "مشاور مالی",
-        "slug": "financial-consultant"
-      }
-    ]
-  },
-  {
-    "name": "اداری و دفتری",
-    "slug": "administrative-and-office",
-    "children": [
-      {
-        "name": "کارمند اداری",
-        "slug": "administrative-employee"
-      },
-      {
-        "name": "منشی",
-        "slug": "secretary"
-      },
-      {
-        "name": "مسئول دفتر",
-        "slug": "office-manager"
-      },
-      {
-        "name": "منشی مدیر عامل",
-        "slug": "ceo-secretary"
-      },
-      {
-        "name": "کارشناس ارتباط با مشتری",
-        "slug": "customer-relations-expert"
-      },
-      {
-        "name": "کارشناس منابع انسانی",
-        "slug": "human-resources-expert"
-      },
-      {
-        "name": "منشی مطب",
-        "slug": "clinic-secretary"
-      },
-      {
-        "name": "کارمند پذیرشگر",
-        "slug": "receptionist-employee"
-      },
-      {
-        "name": "کارمند آژانس مسافرتی",
-        "slug": "travel-agency-employee"
-      },
-      {
-        "name": "منشی آشنا به زبان انگلیسی",
-        "slug": "secretary-familiar-with-english"
-      },
-      {
-        "name": "کارمند آشنا به زبان انگلیسی",
-        "slug": "employee-familiar-with-english"
-      },
-      {
-        "name": "کارمند روابط عمومی",
-        "slug": "public-relations-employee"
-      },
-      {
-        "name": "کارشناس امور مهاجرت",
-        "slug": "immigration-affairs-expert"
-      },
-      {
-        "name": "اپراتور کامپیوتر",
-        "slug": "computer-operator"
-      },
-      {
-        "name": "تایپیست",
-        "slug": "typist"
-      },
-      {
-        "name": "کارمند بیمه",
-        "slug": "insurance-employee"
-      },
-      {
-        "name": "کارمند رزرویشن",
-        "slug": "reservation-employee"
-      }
-    ]
-  },
-  {
-    "name": "کارگر",
-    "slug": "worker",
-    "children": [
-      {
-        "name": "بسته بند",
-        "slug": "packer"
-      },
-      {
-        "name": "کارگر ساده",
-        "slug": "simple-worker"
-      },
-      {
-        "name": "آبدارچی",
-        "slug": "teaboy"
-      },
-      {
-        "name": "نظافتچی",
-        "slug": "cleaner"
-      },
-      {
-        "name": "کارگر انبار",
-        "slug": "warehouse-worker"
-      },
-      {
-        "name": "نگهبان",
-        "slug": "guard"
-      },
-      {
-        "name": "سرایدار",
-        "slug": "janitor"
-      },
-      {
-        "name": "کارگر چاپ و صحافی",
-        "slug": "printing-and-binding-worker"
-      },
-      {
-        "name": "خانه‌دار هتل",
-        "slug": "hotel-housekeeper"
-      },
-      {
-        "name": "خدمتکار منزل",
-        "slug": "domestic-worker"
-      },
-      {
-        "name": "لابی من",
-        "slug": "lobby-man"
-      },
-      {
-        "name": "پارکبان",
-        "slug": "parking-attendant"
-      },
-      {
-        "name": "کارواش کار",
-        "slug": "car-wash-worker"
-      },
-      {
-        "name": "تراکت پخش کن",
-        "slug": "leaflet-distributor"
-      }
-    ]
-  },
-  {
-    "name": "هتل، رستوران و قنادی",
-    "slug": "hotel-restaurant-and-confectionery",
-    "children": [
-      {
-        "name": "مهماندار",
-        "slug": "host"
-      },
-      {
-        "name": "کانتر‌دار",
-        "slug": "counter-staff"
-      },
-      {
-        "name": "پذیرشگر رستوران",
-        "slug": "restaurant-receptionist"
-      },
-      {
-        "name": "آشپز",
-        "slug": "chef"
-      },
-      {
-        "name": "صندوقدار",
-        "slug": "cashier"
-      },
-      {
-        "name": "کارگر رستوران",
-        "slug": "restaurant-worker"
-      },
-      {
-        "name": "سالن کار",
-        "slug": "hall-worker"
-      },
-      {
-        "name": "گارسون",
-        "slug": "waiter"
-      },
-      {
-        "name": "باریستا",
-        "slug": "barista"
-      },
-      {
-        "name": "کافی‌من",
-        "slug": "coffee-man"
-      },
-      {
-        "name": "مدیر رستوران",
-        "slug": "restaurant-manager"
-      },
-      {
-        "name": "ظرف شوی",
-        "slug": "dishwasher"
-      },
-      {
-        "name": "پیتزا زن",
-        "slug": "pizza-maker"
-      },
-      {
-        "name": "ساندویچ زن",
-        "slug": "sandwich-maker"
-      },
-      {
-        "name": "قناد و شیرینی‌پز",
-        "slug": "confectioner-and-pastry-chef"
-      },
-      {
-        "name": "سالاد زن",
-        "slug": "salad-maker"
-      },
-      {
-        "name": "تخته کار",
-        "slug": "cutting-board-worker"
-      },
-      {
-        "name": "مدیر هتل",
-        "slug": "hotel-manager"
-      },
-      {
-        "name": "فر کار",
-        "slug": "oven-worker"
-      }
-    ]
-  },
-  {
-    "name": "کامپیوتر، نرم‌افزار و IT",
-    "slug": "computer-software-and-it",
-    "children": [
-      {
-        "name": "مهندس نرم افزار (Software Engineer)",
-        "slug": "software-engineer",
+    {
+        "name": "کامپیوتر، نرم‌افزار و IT",
+        "slug": "computer-software-and-it",
         "children": [
-          {
-            "name": "توسعه‌دهنده بک‌اند (Back-End Developer)",
-            "slug": "back-end-developer",
-            "children": [
-              {
-                "name": "با زبان Go",
-                "slug": "back-end-go"
-              },
-              {
-                "name": "با زبان Java",
-                "slug": "back-end-java"
-              },
-              {
-                "name": "با زبان Python (Django/Flask)",
-                "slug": "back-end-python"
-              },
-              {
-                "name": "با زبان Node.js",
-                "slug": "back-end-nodejs"
-              },
-              {
-                "name": "با زبان PHP (Laravel)",
-                "slug": "back-end-php"
-              },
-              {
-                "name": "با زبان C# (.NET)",
-                "slug": "back-end-csharp"
-              },
-              {
-                "name": "با زبان Ruby (Rails)",
-                "slug": "back-end-ruby"
-              },
-              {
-                "name": "با زبان C++",
-                "slug": "back-end-cpp"
-              },
-              {
-                "name": "Crypto Engineer",
-                "slug": "crypto-engineer"
-              },
-              {
-                "name": "با زبان Solidity",
-                "slug": "back-end-solidity"
-              },
-              {
-                "name": "با زبان Rust",
-                "slug": "back-end-rust"
-              },
-              {
-                "name": "SDK Engineer",
-                "slug": "sdk-engineer"
-              },
-              {
-                "name": "Blockchain Engineer",
-                "slug": "blockchain-engineer"
-              },
-              {
-                "name": "ASP.NET (C#)",
-                "slug": "back-end-dotnet"
-              },
-              {
-                "name": "با Wordpress",
-                "slug": "wordpress"
-              }
-            ]
-          },
-          {
-            "name": "توسعه‌دهنده فرانت‌اند (Front-End Developer)",
-            "slug": "front-end-developer",
-            "children": [
-              {
-                "name": "با JavaScript (Vanilla)",
-                "slug": "front-end-vanilla-js"
-              },
-              {
-                "name": "با React.js (Next.js)",
-                "slug": "front-end-react"
-              },
-              {
-                "name": "با Vue.js (Nuxt.js)",
-                "slug": "front-end-vue"
-              },
-              {
-                "name": "با Angular",
-                "slug": "front-end-angular"
-              },
-              {
-                "name": "با HTML/CSS/Sass",
-                "slug": "front-end-html-css"
-              }
-            ]
-          },
-          {
-            "name": "توسعه‌دهنده فول‌استک (Full-Stack Developer)",
-            "slug": "full-stack-developer",
-            "children": [
-              {
-                "name": "با MERN Stack (MongoDB, Express, React, Node)",
-                "slug": "full-stack-mern"
-              },
-              {
-                "name": "با MEAN Stack (MongoDB, Express, Angular, Node)",
-                "slug": "full-stack-mean"
-              },
-              {
-                "name": "با LAMP Stack (Linux, Apache, MySQL, PHP)",
-                "slug": "full-stack-lamp"
-              },
-              {
-                "name": "با Django + React",
-                "slug": "full-stack-django-react"
-              },
-              {
-                "name": "با .NET + Angular",
-                "slug": "full-stack-dotnet-angular"
-              },
-              {
-                "name": "با .NET + React",
-                "slug": "full-stack-dotnet-react"
-              }
-            ]
-          },
-          {
-            "name": "Databases",
-            "slug": "databases",
-            "children": [
-              {
-                "name": "Database Administrator (Oracle)",
-                "slug": "database-administrator-oracle",
-                "children": []
-              },
-              {
-                "name": "Database Administrator (PostgreSQL)",
-                "slug": "database-administrator-postgresql",
-                "children": []
-              },
-              {
-                "name": "Database Administrator (MySQL)",
-                "slug": "database-administrator-mysql",
-                "children": []
-              },
-              {
-                "name": "Database Administrator (SQL Server)",
-                "slug": "database-administrator-sql-server",
-                "children": []
-              },
-              {
-                "name": "NoSQL Database Administrator (MongoDB)",
-                "slug": "nosql-database-administrator-mongodb",
-                "children": []
-              },
-              {
-                "name": "Data Modeler",
-                "slug": "data-modeler",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "توسعه‌دهنده موبایل (Mobile Developer)",
-            "slug": "mobile-developer",
-            "children": [
-              {
-                "name": "اندروید (Kotlin/Java)",
-                "slug": "mobile-android"
-              },
-              {
-                "name": "iOS (Swift)",
-                "slug": "mobile-ios"
-              },
-              {
-                "name": "کراس‌پلتفرم (Flutter/Dart)",
-                "slug": "mobile-flutter"
-              },
-              {
-                "name": "کراس‌پلتفرم (React Native)",
-                "slug": "mobile-react-native"
-              },
-              {
-                "name": "کراس‌پلتفرم (Xamarin)",
-                "slug": "mobile-xamarin"
-              }
-            ]
-          },
-          {
-            "name": "مهندس داده (Data Engineer)",
-            "slug": "data-engineer",
-            "children": [
-              {
-                "name": "با Apache Spark",
-                "slug": "data-spark"
-              },
-              {
-                "name": "با Hadoop",
-                "slug": "data-hadoop"
-              },
-              {
-                "name": "با Kafka",
-                "slug": "data-kafka"
-              },
-              {
-                "name": "با SQL/NoSQL (PostgreSQL, MongoDB)",
-                "slug": "data-databases"
-              },
-              {
-                "name": "با Python (Pandas, Airflow)",
-                "slug": "data-python"
-              }
-            ]
-          },
-          {
-            "name": "دانشمند داده (Data Scientist)",
-            "slug": "data-scientist",
-            "children": [
-              {
-                "name": "با Python (Scikit-learn, TensorFlow)",
-                "slug": "data-science-python"
-              },
-              {
-                "name": "با R",
-                "slug": "data-science-r"
-              },
-              {
-                "name": "با SQL و BigQuery",
-                "slug": "data-science-sql"
-              },
-              {
-                "name": "با Tableau/Power BI",
-                "slug": "data-visualization"
-              }
-            ]
-          },
-          {
-            "name": "متخصص هوش مصنوعی و یادگیری ماشین (AI/ML Specialist)",
-            "slug": "ai-ml-specialist",
-            "children": [
-              {
-                "name": "با TensorFlow/Keras",
-                "slug": "ai-tensorflow"
-              },
-              {
-                "name": "با PyTorch",
-                "slug": "ai-pytorch"
-              },
-              {
-                "name": "با Hugging Face (NLP)",
-                "slug": "ai-nlp"
-              },
-              {
-                "name": "با OpenCV (Computer Vision)",
-                "slug": "ai-cv"
-              },
-              {
-                "name": "با Scikit-learn",
-                "slug": "ai-scikit"
-              },
-              {
-                "name": "AI/ML engineer",
-                "slug": "ai-ml-engineer"
-              }
-            ]
-          },
-          {
-            "name": "مهندس DevOps & SRE",
-            "slug": "devops-engineer",
-            "children": [
-              {
-                "name": "DevOps Engineer",
-                "slug": "devops-engineer",
-                "children": []
-              },
-              {
-                "name": "Site Reliability Engineer (SRE)",
-                "slug": "site-reliability-engineer-sre",
-                "children": []
-              },
-              {
-                "name": "Platform Engineer",
-                "slug": "platform-engineer",
-                "children": []
-              },
-              {
-                "name": "Cloud Engineer",
-                "slug": "cloud-engineer",
-                "children": []
-              },
-              {
-                "name": "Infrastructure Engineer",
-                "slug": "infrastructure-engineer",
-                "children": []
-              },
-              {
-                "name": "Release Engineer",
-                "slug": "release-engineer",
-                "children": []
-              },
-              {
-                "name": "Kubernetes Administrator",
-                "slug": "kubernetes-administrator",
-                "children": []
-              },
-              {
-                "name": "Kubernetes Platform Engineer",
-                "slug": "kubernetes-platform-engineer",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "متخصص امنیت سایبری (Cybersecurity Specialist)",
-            "slug": "cybersecurity-specialist",
-            "children": [
-              {
-                "name": "SOC Analyst (L1)",
-                "slug": "soc-analyst-l1",
-                "children": []
-              },
-              {
-                "name": "SOC Analyst (L2)",
-                "slug": "soc-analyst-l2",
-                "children": []
-              },
-              {
-                "name": "SOC Analyst (L3)",
-                "slug": "soc-analyst-l3",
-                "children": []
-              },
-              {
-                "name": "Incident Responder",
-                "slug": "incident-responder",
-                "children": []
-              },
-              {
-                "name": "Digital Forensics Analyst",
-                "slug": "digital-forensics-analyst",
-                "children": []
-              },
-              {
-                "name": "Threat Hunter",
-                "slug": "threat-hunter",
-                "children": []
-              },
-              {
-                "name": "Threat Intelligence Analyst",
-                "slug": "threat-intelligence-analyst",
-                "children": []
-              },
-              {
-                "name": "Malware Analyst",
-                "slug": "malware-analyst",
-                "children": []
-              },
-              {
-                "name": "DFIR Engineer",
-                "slug": "dfir-engineer",
-                "children": []
-              },
-              {
-                "name": "Security Engineer",
-                "slug": "security-engineer",
-                "children": []
-              },
-              {
-                "name": "Application Security Engineer",
-                "slug": "application-security-engineer",
-                "children": []
-              },
-              {
-                "name": "Cloud Security Engineer",
-                "slug": "cloud-security-engineer",
-                "children": []
-              },
-              {
-                "name": "Network Security Engineer",
-                "slug": "network-security-engineer",
-                "children": []
-              },
-              {
-                "name": "Penetration Tester",
-                "slug": "penetration-tester",
-                "children": []
-              },
-              {
-                "name": "Red Team Operator",
-                "slug": "red-team-operator",
-                "children": []
-              },
-              {
-                "name": "Blue Team Engineer",
-                "slug": "blue-team-engineer",
-                "children": []
-              },
-              {
-                "name": "Purple Team Engineer",
-                "slug": "purple-team-engineer",
-                "children": []
-              },
-              {
-                "name": "GRC Specialist",
-                "slug": "grc-specialist",
-                "children": []
-              },
-              {
-                "name": "IAM Engineer",
-                "slug": "iam-engineer",
-                "children": []
-              },
-              {
-                "name": "SIEM Engineer",
-                "slug": "siem-engineer",
-                "children": []
-              },
-              {
-                "name": "DLP Engineer",
-                "slug": "dlp-engineer",
-                "children": []
-              },
-              {
-                "name": "OT Security Engineer",
-                "slug": "ot-security-engineer",
-                "children": []
-              },
-              {
-                "name": "Vulnerability Management Engineer",
-                "slug": "vulnerability-management-engineer",
-                "children": []
-              },
-              {
-                "name": "Security Architect",
-                "slug": "security-architect",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "تحلیل‌گر سیستم (System Analyst)",
-            "slug": "system-analyst",
-            "children": [
-              {
-                "name": "تحلیل‌گر کسب‌وکار IT",
-                "slug": "it-business-analyst"
-              },
-              {
-                "name": "تحلیل‌گر داده‌های سیستم",
-                "slug": "system-data-analyst"
-              }
-            ]
-          },
-          {
-            "name": "مدیر پروژه IT (IT Project Manager)",
-            "slug": "it-project-manager",
-            "children": [
-              {
-                "name": "با Agile/Scrum",
-                "slug": "project-agile"
-              },
-              {
-                "name": "با PMP Certification",
-                "slug": "project-pmp"
-              }
-            ]
-          },
-          {
-            "name": "مهندس شبکه (Network Engineer)",
-            "slug": "network-engineer",
-            "children": [
-              {
-                "name": "با Cisco/CCNA",
-                "slug": "network-cisco"
-              },
-              {
-                "name": "با SDN (Software-Defined Networking)",
-                "slug": "network-sdn"
-              },
-              {
-                "name": "Network Engineer",
-                "slug": "network-engineer",
-                "children": []
-              },
-              {
-                "name": "Network Administrator",
-                "slug": "network-administrator",
-                "children": []
-              },
-              {
-                "name": "Wireless Network Engineer",
-                "slug": "wireless-network-engineer",
-                "children": []
-              },
-              {
-                "name": "VoIP Engineer",
-                "slug": "voip-engineer",
-                "children": []
-              },
-              {
-                "name": "Telecommunications Engineer",
-                "slug": "telecommunications-engineer",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "متخصص پایگاه داده (Database Administrator)",
-            "slug": "database-administrator",
-            "children": [
-              {
-                "name": "با MySQL/PostgreSQL",
-                "slug": "db-relational"
-              },
-              {
-                "name": "با MongoDB/Cassandra",
-                "slug": "db-nosql"
-              }
-            ]
-          },
-          {
-            "name": "توسعه‌دهنده بازی (Game Developer)",
-            "slug": "game-developer",
-            "children": [
-              {
-                "name": "با Unity (C#)",
-                "slug": "game-unity"
-              },
-              {
-                "name": "با Unreal Engine (C++)",
-                "slug": "game-unreal"
-              },
-              {
-                "name": "Game Developer (Unreal)",
-                "slug": "game-developer-unreal",
-                "children": []
-              },
-              {
-                "name": "Game Designer",
-                "slug": "game-designer",
-                "children": []
-              },
-              {
-                "name": "Technical Artist",
-                "slug": "technical-artist",
-                "children": []
-              },
-              {
-                "name": "Game Tester",
-                "slug": "game-tester",
-                "children": []
-              }
-            ]
-          },
-          {
-            "name": "متخصص بلاکچین (Blockchain Developer)",
-            "slug": "blockchain-developer",
-            "children": [
-              {
-                "name": "با Ethereum/Solidity",
-                "slug": "blockchain-ethereum"
-              },
-              {
-                "name": "با Hyperledger",
-                "slug": "blockchain-hyperledger"
-              }
-            ]
-          },
-          {
-            "name": "مهندس تست نرم افزار (Quality Assurance (QA))",
-            "slug": "quality-assurance",
-            "children": [
-              {
-                "name": "QA Engineer",
-                "slug": "qa-engineer",
-                "children": []
-              },
-              {
-                "name": "Test Automation Engineer",
-                "slug": "test-automation-engineer",
-                "children": []
-              },
-              {
-                "name": "Performance Test Engineer",
-                "slug": "performance-test-engineer",
-                "children": []
-              },
-              {
-                "name": "Security Test Engineer",
-                "slug": "security-test-engineer",
-                "children": []
-              },
-              {
-                "name": "Manual Tester",
-                "slug": "manual-tester",
-                "children": []
-              },
-              {
-                "name": "Quality Manager",
-                "slug": "quality-manager",
-                "children": []
-              }
-            ]
-          }
+            {
+                "name": "مهندس نرم افزار (Software Engineer)",
+                "slug": "software-engineer",
+                "children": [
+                    {
+                        "name": "توسعه‌دهنده بک‌اند (Back-End Developer)",
+                        "slug": "back-end-developer",
+                        "children": [
+                            {
+                                "name": "Back-end (Go)",
+                                "slug": "back-end-go"
+                            },
+                            {
+                                "name": "Back-end (Java)",
+                                "slug": "back-end-java"
+                            },
+                            {
+                                "name": "Python (Django/Flask)",
+                                "slug": "back-end-python"
+                            },
+                            {
+                                "name": "Back-end (Node.js)",
+                                "slug": "back-end-nodejs"
+                            },
+                            {
+                                "name": "Back-end - PHP (Laravel)",
+                                "slug": "back-end-php"
+                            },
+                            {
+                                "name": "Back-end - C# (.NET)",
+                                "slug": "back-end-csharp"
+                            },
+                            {
+                                "name": "Back-end - Ruby (Rails)",
+                                "slug": "back-end-ruby"
+                            },
+                            {
+                                "name": "Back-end - C++",
+                                "slug": "back-end-cpp"
+                            },
+                            {
+                                "name": "Crypto Engineer",
+                                "slug": "crypto-engineer"
+                            },
+                            {
+                                "name": "Solidity",
+                                "slug": "back-end-solidity"
+                            },
+                            {
+                                "name": "Back-end (Rust)",
+                                "slug": "back-end-rust"
+                            },
+                            {
+                                "name": "SDK Engineer",
+                                "slug": "sdk-engineer"
+                            },
+                            {
+                                "name": "Blockchain Engineer",
+                                "slug": "blockchain-engineer"
+                            },
+                            {
+                                "name": "Back-end - ASP.NET (C#)",
+                                "slug": "back-end-dotnet"
+                            },
+                            {
+                                "name": "توسعه دهنده Wordpress",
+                                "slug": "wordpress"
+                            },
+                            {
+                                "name": "برنامه نویس PLC",
+                                "slug": "plc-programmer"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "توسعه‌دهنده فرانت‌اند (Front-End Developer)",
+                        "slug": "front-end-developer",
+                        "children": [
+                            {
+                                "name": "Front-End - JavaScript (Vanilla)",
+                                "slug": "front-end-vanilla-js"
+                            },
+                            {
+                                "name": "Front-End - React.js (Next.js)",
+                                "slug": "front-end-react"
+                            },
+                            {
+                                "name": "Front-End - Vue.js (Nuxt.js)",
+                                "slug": "front-end-vue"
+                            },
+                            {
+                                "name": "Front-End - Angular",
+                                "slug": "front-end-angular"
+                            },
+                            {
+                                "name": "Front-End - HTML/CSS/Sass",
+                                "slug": "front-end-html-css"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "توسعه‌دهنده فول‌استک (Full-Stack Developer)",
+                        "slug": "full-stack-developer",
+                        "children": [
+                            {
+                                "name": "با MERN Stack (MongoDB, Express, React, Node)",
+                                "slug": "full-stack-mern"
+                            },
+                            {
+                                "name": "با MEAN Stack (MongoDB, Express, Angular, Node)",
+                                "slug": "full-stack-mean"
+                            },
+                            {
+                                "name": "با LAMP Stack (Linux, Apache, MySQL, PHP)",
+                                "slug": "full-stack-lamp"
+                            },
+                            {
+                                "name": "با Django + React",
+                                "slug": "full-stack-django-react"
+                            },
+                            {
+                                "name": "با .NET + Angular",
+                                "slug": "full-stack-dotnet-angular"
+                            },
+                            {
+                                "name": "با .NET + React",
+                                "slug": "full-stack-dotnet-react"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Databases",
+                        "slug": "databases",
+                        "children": [
+                            {
+                                "name": "Database Administrator (Oracle)",
+                                "slug": "database-administrator-oracle",
+                                "children": []
+                            },
+                            {
+                                "name": "Database Administrator (PostgreSQL)",
+                                "slug": "database-administrator-postgresql",
+                                "children": []
+                            },
+                            {
+                                "name": "Database Administrator (MySQL)",
+                                "slug": "database-administrator-mysql",
+                                "children": []
+                            },
+                            {
+                                "name": "Database Administrator (SQL Server)",
+                                "slug": "database-administrator-sql-server",
+                                "children": []
+                            },
+                            {
+                                "name": "NoSQL Database Administrator (MongoDB)",
+                                "slug": "nosql-database-administrator-mongodb",
+                                "children": []
+                            },
+                            {
+                                "name": "Data Modeler",
+                                "slug": "data-modeler",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "توسعه‌دهنده موبایل (Mobile Developer)",
+                        "slug": "mobile-developer",
+                        "children": [
+                            {
+                                "name": "اندروید (Kotlin/Java)",
+                                "slug": "mobile-android"
+                            },
+                            {
+                                "name": "iOS (Swift)",
+                                "slug": "mobile-ios"
+                            },
+                            {
+                                "name": "کراس‌پلتفرم (Flutter/Dart)",
+                                "slug": "mobile-flutter"
+                            },
+                            {
+                                "name": "کراس‌پلتفرم (React Native)",
+                                "slug": "mobile-react-native"
+                            },
+                            {
+                                "name": "کراس‌پلتفرم (Xamarin)",
+                                "slug": "mobile-xamarin"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "مهندس داده (Data Engineer)",
+                        "slug": "data-engineer",
+                        "children": [
+                            {
+                                "name": "با Apache Spark",
+                                "slug": "data-spark"
+                            },
+                            {
+                                "name": "با Hadoop",
+                                "slug": "data-hadoop"
+                            },
+                            {
+                                "name": "با Kafka",
+                                "slug": "data-kafka"
+                            },
+                            {
+                                "name": "با SQL/NoSQL (PostgreSQL, MongoDB)",
+                                "slug": "data-databases"
+                            },
+                            {
+                                "name": "با Python (Pandas, Airflow)",
+                                "slug": "data-python"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "دانشمند داده (Data Scientist)",
+                        "slug": "data-scientist",
+                        "children": [
+                            {
+                                "name": "با Python (Scikit-learn, TensorFlow)",
+                                "slug": "data-science-python"
+                            },
+                            {
+                                "name": "با R",
+                                "slug": "data-science-r"
+                            },
+                            {
+                                "name": "با SQL و BigQuery",
+                                "slug": "data-science-sql"
+                            },
+                            {
+                                "name": "با Tableau/Power BI",
+                                "slug": "data-visualization"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "متخصص هوش مصنوعی و یادگیری ماشین (AI/ML Specialist)",
+                        "slug": "ai-ml-specialist",
+                        "children": [
+                            {
+                                "name": "با TensorFlow/Keras",
+                                "slug": "ai-tensorflow"
+                            },
+                            {
+                                "name": "با PyTorch",
+                                "slug": "ai-pytorch"
+                            },
+                            {
+                                "name": "با Hugging Face (NLP)",
+                                "slug": "ai-nlp"
+                            },
+                            {
+                                "name": "با OpenCV (Computer Vision)",
+                                "slug": "ai-cv"
+                            },
+                            {
+                                "name": "با Scikit-learn",
+                                "slug": "ai-scikit"
+                            },
+                            {
+                                "name": "AI/ML engineer",
+                                "slug": "ai-ml-engineer"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "مهندس DevOps & SRE",
+                        "slug": "devops-engineer",
+                        "children": [
+                            {
+                                "name": "DevOps Engineer",
+                                "slug": "devops-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Site Reliability Engineer (SRE)",
+                                "slug": "site-reliability-engineer-sre",
+                                "children": []
+                            },
+                            {
+                                "name": "Platform Engineer",
+                                "slug": "platform-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Cloud Engineer",
+                                "slug": "cloud-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Infrastructure Engineer",
+                                "slug": "infrastructure-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Release Engineer",
+                                "slug": "release-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Kubernetes Administrator",
+                                "slug": "kubernetes-administrator",
+                                "children": []
+                            },
+                            {
+                                "name": "Kubernetes Platform Engineer",
+                                "slug": "kubernetes-platform-engineer",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "متخصص امنیت سایبری (Cybersecurity Specialist)",
+                        "slug": "cybersecurity-specialist",
+                        "children": [
+                            {
+                                "name": "SOC Analyst (L1)",
+                                "slug": "soc-analyst-l1",
+                                "children": []
+                            },
+                            {
+                                "name": "SOC Analyst (L2)",
+                                "slug": "soc-analyst-l2",
+                                "children": []
+                            },
+                            {
+                                "name": "SOC Analyst (L3)",
+                                "slug": "soc-analyst-l3",
+                                "children": []
+                            },
+                            {
+                                "name": "Incident Responder",
+                                "slug": "incident-responder",
+                                "children": []
+                            },
+                            {
+                                "name": "Digital Forensics Analyst",
+                                "slug": "digital-forensics-analyst",
+                                "children": []
+                            },
+                            {
+                                "name": "Threat Hunter",
+                                "slug": "threat-hunter",
+                                "children": []
+                            },
+                            {
+                                "name": "Threat Intelligence Analyst",
+                                "slug": "threat-intelligence-analyst",
+                                "children": []
+                            },
+                            {
+                                "name": "Malware Analyst",
+                                "slug": "malware-analyst",
+                                "children": []
+                            },
+                            {
+                                "name": "DFIR Engineer",
+                                "slug": "dfir-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Security Engineer",
+                                "slug": "security-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Application Security Engineer",
+                                "slug": "application-security-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Cloud Security Engineer",
+                                "slug": "cloud-security-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Network Security Engineer",
+                                "slug": "network-security-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Penetration Tester",
+                                "slug": "penetration-tester",
+                                "children": []
+                            },
+                            {
+                                "name": "Red Team Operator",
+                                "slug": "red-team-operator",
+                                "children": []
+                            },
+                            {
+                                "name": "Blue Team Engineer",
+                                "slug": "blue-team-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Purple Team Engineer",
+                                "slug": "purple-team-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "GRC Specialist",
+                                "slug": "grc-specialist",
+                                "children": []
+                            },
+                            {
+                                "name": "IAM Engineer",
+                                "slug": "iam-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "SIEM Engineer",
+                                "slug": "siem-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "DLP Engineer",
+                                "slug": "dlp-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "OT Security Engineer",
+                                "slug": "ot-security-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Vulnerability Management Engineer",
+                                "slug": "vulnerability-management-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Security Architect",
+                                "slug": "security-architect",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "تحلیل‌گر سیستم (System Analyst)",
+                        "slug": "system-analyst",
+                        "children": [
+                            {
+                                "name": "تحلیل‌گر کسب‌وکار IT",
+                                "slug": "it-business-analyst"
+                            },
+                            {
+                                "name": "تحلیل‌گر داده‌های سیستم",
+                                "slug": "system-data-analyst"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "مدیر پروژه IT (IT Project Manager)",
+                        "slug": "it-project-manager",
+                        "children": [
+                            {
+                                "name": "با Agile/Scrum",
+                                "slug": "project-agile"
+                            },
+                            {
+                                "name": "با PMP Certification",
+                                "slug": "project-pmp"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "مهندس شبکه (Network Engineer)",
+                        "slug": "network-engineer",
+                        "children": [
+                            {
+                                "name": "با Cisco/CCNA",
+                                "slug": "network-cisco"
+                            },
+                            {
+                                "name": "با SDN (Software-Defined Networking)",
+                                "slug": "network-sdn"
+                            },
+                            {
+                                "name": "Network Engineer",
+                                "slug": "network-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Network Administrator",
+                                "slug": "network-administrator",
+                                "children": []
+                            },
+                            {
+                                "name": "Wireless Network Engineer",
+                                "slug": "wireless-network-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "VoIP Engineer",
+                                "slug": "voip-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Telecommunications Engineer",
+                                "slug": "telecommunications-engineer",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "متخصص پایگاه داده (Database Administrator)",
+                        "slug": "database-administrator",
+                        "children": [
+                            {
+                                "name": "با MySQL/PostgreSQL",
+                                "slug": "db-relational"
+                            },
+                            {
+                                "name": "با MongoDB/Cassandra",
+                                "slug": "db-nosql"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "توسعه‌دهنده بازی (Game Developer)",
+                        "slug": "game-developer",
+                        "children": [
+                            {
+                                "name": "با Unity (C#)",
+                                "slug": "game-unity"
+                            },
+                            {
+                                "name": "با Unreal Engine (C++)",
+                                "slug": "game-unreal"
+                            },
+                            {
+                                "name": "Game Developer (Unreal)",
+                                "slug": "game-developer-unreal",
+                                "children": []
+                            },
+                            {
+                                "name": "Game Designer",
+                                "slug": "game-designer",
+                                "children": []
+                            },
+                            {
+                                "name": "Technical Artist",
+                                "slug": "technical-artist",
+                                "children": []
+                            },
+                            {
+                                "name": "Game Tester",
+                                "slug": "game-tester",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "متخصص بلاکچین (Blockchain Developer)",
+                        "slug": "blockchain-developer",
+                        "children": [
+                            {
+                                "name": "با Ethereum/Solidity",
+                                "slug": "blockchain-ethereum"
+                            },
+                            {
+                                "name": "با Hyperledger",
+                                "slug": "blockchain-hyperledger"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "مهندس تست نرم افزار (Quality Assurance (QA))",
+                        "slug": "quality-assurance",
+                        "children": [
+                            {
+                                "name": "QA Engineer",
+                                "slug": "qa-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Test Automation Engineer",
+                                "slug": "test-automation-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Performance Test Engineer",
+                                "slug": "performance-test-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Security Test Engineer",
+                                "slug": "security-test-engineer",
+                                "children": []
+                            },
+                            {
+                                "name": "Manual Tester",
+                                "slug": "manual-tester",
+                                "children": []
+                            },
+                            {
+                                "name": "Quality Manager",
+                                "slug": "quality-manager",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Product & Delivery",
+                "slug": "product-and-delivery",
+                "children": [
+                    {
+                        "name": "Product Manager",
+                        "slug": "product-manager",
+                        "children": []
+                    },
+                    {
+                        "name": "Technical Product Manager",
+                        "slug": "technical-product-manager",
+                        "children": []
+                    },
+                    {
+                        "name": "Product Owner",
+                        "slug": "product-owner",
+                        "children": []
+                    },
+                    {
+                        "name": "Scrum Master",
+                        "slug": "scrum-master",
+                        "children": []
+                    },
+                    {
+                        "name": "Agile Coach",
+                        "slug": "agile-coach",
+                        "children": []
+                    },
+                    {
+                        "name": "Program Manager",
+                        "slug": "program-manager",
+                        "children": []
+                    },
+                    {
+                        "name": "Project Manager (IT)",
+                        "slug": "project-manager-it",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "name": "Design & UX",
+                "slug": "design-and-ux",
+                "children": [
+                    {
+                        "name": "UI Designer",
+                        "slug": "ui-designer",
+                        "children": []
+                    },
+                    {
+                        "name": "UX Designer",
+                        "slug": "ux-designer",
+                        "children": []
+                    },
+                    {
+                        "name": "Product Designer",
+                        "slug": "product-designer",
+                        "children": []
+                    },
+                    {
+                        "name": "UX Researcher",
+                        "slug": "ux-researcher",
+                        "children": []
+                    },
+                    {
+                        "name": "Interaction Designer",
+                        "slug": "interaction-designer",
+                        "children": []
+                    },
+                    {
+                        "name": "Design Systems Engineer",
+                        "slug": "design-systems-engineer",
+                        "children": []
+                    },
+                    {
+                        "name": "User Research",
+                        "slug": "user-research",
+                        "children": []
+                    },
+                    {
+                        "name": "Motion Designer",
+                        "slug": "motion-designer",
+                        "children": []
+                    },
+                    {
+                        "name": "UI Developer",
+                        "slug": "ui-developer",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "name": "مهندس کامپیوتر",
+                "slug": "computer-engineer"
+            },
+            {
+                "name": "کارشناس شبکه های اجتماعی",
+                "slug": "social-media-expert"
+            },
+            {
+                "name": "تکنسین شبکه",
+                "slug": "network-technician"
+            },
+            {
+                "name": "متخصص شبکه",
+                "slug": "network-specialist"
+            },
+            {
+                "name": "کارشناس دیجیتال مارکتینگ",
+                "slug": "digital-marketing-expert"
+            },
+            {
+                "name": "متخصص SEO",
+                "slug": "seo-specialist"
+            },
+            {
+                "name": "Help Desk",
+                "slug": "help-desk"
+            },
+            {
+                "name": "پشتیبان نرم‌افزار",
+                "slug": "software-support"
+            },
+            {
+                "name": "پشتیبان سایت",
+                "slug": "website-support"
+            },
+            {
+                "name": "تکنسین کامپیوتر",
+                "slug": "computer-technician"
+            },
+            {
+                "name": "طراح وب سایت",
+                "slug": "website-designer"
+            },
+            {
+                "name": "وردپرس کار",
+                "slug": "wordpress-developer"
+            },
+            {
+                "name": "نصاب دوربین و دزدگیر",
+                "slug": "camera-and-alarm-installer"
+            },
+            {
+                "name": "طراح UI|UX",
+                "slug": "ui-ux-designer"
+            },
+            {
+                "name": "کارشناس امنیت سایبری",
+                "slug": "cybersecurity-expert"
+            },
+            {
+                "name": "نصاب شبکه",
+                "slug": "network-installer"
+            },
+            {
+                "name": "متخصص پایگاه داده",
+                "slug": "database-specialist"
+            },
+            {
+                "name": "مدیر وب سایت",
+                "slug": "website-manager"
+            },
+            {
+                "name": "مدیر سرور",
+                "slug": "server-manager"
+            },
+            {
+                "name": "دکل کار",
+                "slug": "tower-worker"
+            },
+            {
+                "name": "نصاب اینترنت",
+                "slug": "internet-installer"
+            },
+            {
+                "name": "گرافیست وب",
+                "slug": "web-graphic-designer"
+            },
+            {
+                "name": "کارشناس تست نرم‌افزار",
+                "slug": "software-test-expert"
+            },
+            {
+                "name": "مدیر پروژه نرم افزار",
+                "slug": "software-project-manager"
+            }
         ]
-      },
-      {
-        "name": "Product & Delivery",
-        "slug": "product-and-delivery",
+    },
+    {
+        "name": "فروش و بازاریابی",
+        "slug": "sales-and-marketing",
         "children": [
-          {
-            "name": "Product Manager",
-            "slug": "product-manager",
-            "children": []
-          },
-          {
-            "name": "Technical Product Manager",
-            "slug": "technical-product-manager",
-            "children": []
-          },
-          {
-            "name": "Product Owner",
-            "slug": "product-owner",
-            "children": []
-          },
-          {
-            "name": "Scrum Master",
-            "slug": "scrum-master",
-            "children": []
-          },
-          {
-            "name": "Agile Coach",
-            "slug": "agile-coach",
-            "children": []
-          },
-          {
-            "name": "Program Manager",
-            "slug": "program-manager",
-            "children": []
-          },
-          {
-            "name": "Project Manager (IT)",
-            "slug": "project-manager-it",
-            "children": []
-          }
+            {
+                "name": "کارشناس فروش",
+                "slug": "sales-expert"
+            },
+            {
+                "name": "کارمند فروش",
+                "slug": "sales-employee"
+            },
+            {
+                "name": "بازاریاب و ویزیتور",
+                "slug": "marketer-and-visitor"
+            },
+            {
+                "name": "پروموتر",
+                "slug": "promoter"
+            },
+            {
+                "name": "فروشنده",
+                "slug": "salesperson"
+            },
+            {
+                "name": "مدیر بازاریابی",
+                "slug": "marketing-manager"
+            },
+            {
+                "name": "مدیر فروش",
+                "slug": "sales-manager"
+            },
+            {
+                "name": "فروش و بازاریابی بیمه",
+                "slug": "insurance-sales-and-marketing"
+            },
+            {
+                "name": "نمایندگی بیمه",
+                "slug": "insurance-agency"
+            },
+            {
+                "name": "نماینده علمی فروش",
+                "slug": "medical-sales-representative"
+            },
+            {
+                "name": "کارشناس خدمات پس از فروش",
+                "slug": "after-sales-service-expert"
+            },
+            {
+                "name": "برنامه‌ریزی فروش",
+                "slug": "sales-planning"
+            },
+            {
+                "name": "کارشناس تحقیقات بازار",
+                "slug": "market-research-expert"
+            },
+            {
+                "name": "کارشناس تبلیغات",
+                "slug": "advertising-expert"
+            },
+            {
+                "name": "مرچندایزر",
+                "slug": "merchandiser"
+            },
+            {
+                "name": "مسئول چیدمان",
+                "slug": "arrangement-officer"
+            },
+            {
+                "name": "تحلیلگر بازار",
+                "slug": "market-analyst"
+            },
+            {
+                "name": "مدیر تبلیغات",
+                "slug": "advertising-manager"
+            },
+            {
+                "name": "فروش و بازاریابی کارت تخفیف",
+                "slug": "discount-card-sales-and-marketing"
+            },
+            {
+                "name": "نمایندگی کارت تخفیف",
+                "slug": "discount-card-agency"
+            }
         ]
-      },
-      {
-        "name": "Design & UX",
-        "slug": "design-and-ux",
+    },
+    {
+        "name": "فنی و مهندسی",
+        "slug": "technical-and-engineering",
         "children": [
-          {
-            "name": "UI Designer",
-            "slug": "ui-designer",
-            "children": []
-          },
-          {
-            "name": "UX Designer",
-            "slug": "ux-designer",
-            "children": []
-          },
-          {
-            "name": "Product Designer",
-            "slug": "product-designer",
-            "children": []
-          },
-          {
-            "name": "UX Researcher",
-            "slug": "ux-researcher",
-            "children": []
-          },
-          {
-            "name": "Interaction Designer",
-            "slug": "interaction-designer",
-            "children": []
-          },
-          {
-            "name": "Design Systems Engineer",
-            "slug": "design-systems-engineer",
-            "children": []
-          },
-          {
-            "name": "User Research",
-            "slug": "user-research",
-            "children": []
-          },
-          {
-            "name": "Motion Designer",
-            "slug": "motion-designer",
-            "children": []
-          },
-          {
-            "name": "UI Developer",
-            "slug": "ui-developer",
-            "children": []
-          }
+            {
+                "name": "مهندس مکانیک",
+                "slug": "mechanical-engineer"
+            },
+            {
+                "name": "مهندس صنایع",
+                "slug": "industrial-engineer"
+            },
+            {
+                "name": "مهندس برق و الکترونیک",
+                "slug": "electrical-and-electronic-engineer"
+            },
+            {
+                "name": "تکنسین الکترونیک",
+                "slug": "electronics-technician"
+            },
+            {
+                "name": "تکنسین مکانیک",
+                "slug": "mechanical-technician"
+            },
+            {
+                "name": "مهندس شیمی",
+                "slug": "chemical-engineer"
+            },
+            {
+                "name": "تکنسین فنی",
+                "slug": "technical-technician"
+            },
+            {
+                "name": "مهندس متالورژی",
+                "slug": "metallurgy-engineer"
+            },
+            {
+                "name": "مهندس مواد",
+                "slug": "materials-engineer"
+            },
+            {
+                "name": "مهندس صنایع غذایی",
+                "slug": "food-industry-engineer"
+            },
+            {
+                "name": "تکنسین تاسیسات ساختمان",
+                "slug": "building-installation-technician"
+            },
+            {
+                "name": "مهندس پلیمر و رنگ",
+                "slug": "polymer-and-paint-engineer"
+            },
+            {
+                "name": "طراحی صنعتی",
+                "slug": "industrial-design"
+            },
+            {
+                "name": "نقشه‌کش صنعتی",
+                "slug": "industrial-drafter"
+            },
+            {
+                "name": "مهندس معدن",
+                "slug": "mining-engineer"
+            },
+            {
+                "name": "مهندس مخابرات",
+                "slug": "telecommunications-engineer"
+            },
+            {
+                "name": "مهندس پزشکی",
+                "slug": "biomedical-engineer"
+            },
+            {
+                "name": "مهندس اتومکانیک",
+                "slug": "auto-mechanic-engineer"
+            },
+            {
+                "name": "مهندس کشاورزی",
+                "slug": "agricultural-engineer"
+            },
+            {
+                "name": "مهندس نساجی",
+                "slug": "textile-engineer"
+            },
+            {
+                "name": "کارشناس GIS",
+                "slug": "gis-expert"
+            },
+            {
+                "name": "مهندس نفت",
+                "slug": "petroleum-engineer"
+            },
+            {
+                "name": "مهندس هسته‌ای",
+                "slug": "nuclear-engineer"
+            }
         ]
-      },
-      {
-        "name": "مهندس کامپیوتر",
-        "slug": "computer-engineer"
-      },
-      {
-        "name": "کارشناس شبکه های اجتماعی",
-        "slug": "social-media-expert"
-      },
-      {
-        "name": "تکنسین شبکه",
-        "slug": "network-technician"
-      },
-      {
-        "name": "متخصص شبکه",
-        "slug": "network-specialist"
-      },
-      {
-        "name": "کارشناس دیجیتال مارکتینگ",
-        "slug": "digital-marketing-expert"
-      },
-      {
-        "name": "متخصص SEO",
-        "slug": "seo-specialist"
-      },
-      {
-        "name": "Help Desk",
-        "slug": "help-desk"
-      },
-      {
-        "name": "پشتیبان نرم‌افزار",
-        "slug": "software-support"
-      },
-      {
-        "name": "پشتیبان سایت",
-        "slug": "website-support"
-      },
-      {
-        "name": "تکنسین کامپیوتر",
-        "slug": "computer-technician"
-      },
-      {
-        "name": "طراح وب سایت",
-        "slug": "website-designer"
-      },
-      {
-        "name": "وردپرس کار",
-        "slug": "wordpress-developer"
-      },
-      {
-        "name": "نصاب دوربین و دزدگیر",
-        "slug": "camera-and-alarm-installer"
-      },
-      {
-        "name": "طراح UI|UX",
-        "slug": "ui-ux-designer"
-      },
-      {
-        "name": "کارشناس امنیت سایبری",
-        "slug": "cybersecurity-expert"
-      },
-      {
-        "name": "نصاب شبکه",
-        "slug": "network-installer"
-      },
-      {
-        "name": "متخصص پایگاه داده",
-        "slug": "database-specialist"
-      },
-      {
-        "name": "مدیر وب سایت",
-        "slug": "website-manager"
-      },
-      {
-        "name": "مدیر سرور",
-        "slug": "server-manager"
-      },
-      {
-        "name": "دکل کار",
-        "slug": "tower-worker"
-      },
-      {
-        "name": "نصاب اینترنت",
-        "slug": "internet-installer"
-      },
-      {
-        "name": "گرافیست وب",
-        "slug": "web-graphic-designer"
-      },
-      {
-        "name": "کارشناس تست نرم‌افزار",
-        "slug": "software-test-expert"
-      },
-      {
-        "name": "مدیر پروژه نرم افزار",
-        "slug": "software-project-manager"
-      }
-    ]
-  },
-  {
-    "name": "کارگر ماهر",
-    "slug": "skilled-worker",
-    "children": [
-      {
-        "name": "اپراتور تولید",
-        "slug": "production-operator"
-      },
-      {
-        "name": "اپراتور دستگاه",
-        "slug": "machine-operator"
-      },
-      {
-        "name": "مونتاژ کار",
-        "slug": "assembler"
-      },
-      {
-        "name": "جوشکار",
-        "slug": "welder"
-      },
-      {
-        "name": "CNC کار",
-        "slug": "cnc-operator"
-      },
-      {
-        "name": "تراشکار",
-        "slug": "lathe-operator"
-      },
-      {
-        "name": "لوله کش",
-        "slug": "plumber"
-      },
-      {
-        "name": "برق کار صنعتی",
-        "slug": "industrial-electrician"
-      },
-      {
-        "name": "برقکار",
-        "slug": "electrician"
-      },
-      {
-        "name": "فرزکار",
-        "slug": "milling-machine-operator"
-      },
-      {
-        "name": "تزریق کار پلاستیک",
-        "slug": "plastic-injection-operator"
-      },
-      {
-        "name": "نصاب",
-        "slug": "installer"
-      },
-      {
-        "name": "MDF کار",
-        "slug": "mdf-worker"
-      },
-      {
-        "name": "کابینت ساز",
-        "slug": "cabinet-maker"
-      },
-      {
-        "name": "نجار",
-        "slug": "carpenter"
-      },
-      {
-        "name": "قالبساز",
-        "slug": "molder"
-      },
-      {
-        "name": "صحاف و چاپ",
-        "slug": "binder-and-printer"
-      },
-      {
-        "name": "پرس کار",
-        "slug": "press-operator"
-      },
-      {
-        "name": "مبل ساز",
-        "slug": "furniture-maker"
-      },
-      {
-        "name": "آهنگر",
-        "slug": "blacksmith"
-      },
-      {
-        "name": "نانوا",
-        "slug": "baker"
-      },
-      {
-        "name": "کارگر ماهر ساختمانی",
-        "slug": "skilled-construction-worker"
-      },
-      {
-        "name": "باغبان",
-        "slug": "gardener"
-      },
-      {
-        "name": "قصاب",
-        "slug": "butcher"
-      },
-      {
-        "name": "طلاساز",
-        "slug": "goldsmith"
-      },
-      {
-        "name": "کارگر ماهر گوشت و مرغ",
-        "slug": "skilled-meat-and-poultry-worker"
-      },
-      {
-        "name": "فلزکار",
-        "slug": "metal-worker"
-      },
-      {
-        "name": "ورق کار",
-        "slug": "sheet-metal-worker"
-      },
-      {
-        "name": "کارگر ماهر کیف و کفش",
-        "slug": "skilled-bag-and-shoe-worker"
-      },
-      {
-        "name": "بنا",
-        "slug": "builder"
-      },
-      {
-        "name": "شیشه بر",
-        "slug": "glass-cutter"
-      },
-      {
-        "name": "کاشی‌کار",
-        "slug": "tile-layer"
-      },
-      {
-        "name": "کناف کار",
-        "slug": "knauf-worker"
-      },
-      {
-        "name": "نقاش ساختمان",
-        "slug": "building-painter"
-      },
-      {
-        "name": "قالی باف",
-        "slug": "carpet-weaver"
-      },
-      {
-        "name": "گچ‌کار",
-        "slug": "plasterer"
-      }
-    ]
-  },
-  {
-    "name": "خرید، تدارکات و زنجیره تامین",
-    "slug": "purchasing-procurement-and-supply-chain",
-    "children": [
-      {
-        "name": "انباردار",
-        "slug": "warehouseman"
-      },
-      {
-        "name": "کارشناس خرید و تدارکات",
-        "slug": "purchasing-and-procurement-expert"
-      },
-      {
-        "name": "مدیر انبار",
-        "slug": "warehouse-manager"
-      },
-      {
-        "name": "کارشناس لجستیک",
-        "slug": "logistics-expert"
-      }
-    ]
-  },
-  {
-    "name": "صنایع و تولید",
-    "slug": "industries-and-production",
-    "children": [
-      {
-        "name": "کارشناس کنترل کیفی",
-        "slug": "quality-control-expert"
-      },
-      {
-        "name": "کارشناس برنامه ریزی",
-        "slug": "planning-expert"
-      },
-      {
-        "name": "کارشناس HSE",
-        "slug": "hse-expert"
-      },
-      {
-        "name": "کارشناس کنترل پروژه",
-        "slug": "project-control-expert"
-      },
-      {
-        "name": "کارشناس تضمین کیفیت",
-        "slug": "quality-assurance-expert"
-      },
-      {
-        "name": "مدیر کنترل کیفی",
-        "slug": "quality-control-manager"
-      },
-      {
-        "name": "مدیر برنامه ریزی",
-        "slug": "planning-manager"
-      },
-      {
-        "name": "مدیر کارخانه",
-        "slug": "factory-manager"
-      },
-      {
-        "name": "مدیر تضمین کیفیت",
-        "slug": "quality-assurance-manager"
-      },
-      {
-        "name": "کارشناس ERP",
-        "slug": "erp-expert"
-      },
-      {
-        "name": "کارشناس ایزو",
-        "slug": "iso-expert"
-      }
-    ]
-  },
-  {
-    "name": "درمان، پزشکی و سلامت",
-    "slug": "treatment-medical-and-health",
-    "children": [
-      {
-        "name": "Med Rep",
-        "slug": "med-rep"
-      },
-      {
-        "name": "پرستار",
-        "slug": "nurse"
-      },
-      {
-        "name": "دستیار دندانپزشک",
-        "slug": "dental-assistant"
-      },
-      {
-        "name": "تکنسین داروخانه",
-        "slug": "pharmacy-technician"
-      },
-      {
-        "name": "نسخه پیچ",
-        "slug": "prescription-filler"
-      },
-      {
-        "name": "پزشک",
-        "slug": "physician"
-      },
-      {
-        "name": "روانشناس",
-        "slug": "psychologist"
-      },
-      {
-        "name": "مشاور پوست و مو",
-        "slug": "skin-and-hair-consultant"
-      },
-      {
-        "name": "اپراتور لیزر پزشکی",
-        "slug": "medical-laser-operator"
-      },
-      {
-        "name": "تکنسین آزمایشگاه",
-        "slug": "laboratory-technician"
-      },
-      {
-        "name": "بهیار",
-        "slug": "health-aid"
-      },
-      {
-        "name": "دستیار پزشک",
-        "slug": "physician-assistant"
-      },
-      {
-        "name": "نگهدار کودک و سالمند",
-        "slug": "child-and-elderly-caregiver"
-      },
-      {
-        "name": "ماساژور",
-        "slug": "masseur"
-      },
-      {
-        "name": "تکنسین اتاق عمل",
-        "slug": "operating-room-technician"
-      },
-      {
-        "name": "دامپزشک",
-        "slug": "veterinarian"
-      },
-      {
-        "name": "تکنسین بیهوشی",
-        "slug": "anesthesia-technician"
-      },
-      {
-        "name": "ماما",
-        "slug": "midwife"
-      },
-      {
-        "name": "داروساز",
-        "slug": "pharmacist"
-      },
-      {
-        "name": "دندانپزشک",
-        "slug": "dentist"
-      },
-      {
-        "name": "مشاور تغذیه",
-        "slug": "nutrition-consultant"
-      },
-      {
-        "name": "مددکار",
-        "slug": "social-worker"
-      },
-      {
-        "name": "فیزیوتراپ",
-        "slug": "physiotherapist"
-      },
-      {
-        "name": "تکنسین درمانی",
-        "slug": "medical-technician"
-      },
-      {
-        "name": "رادیولوژییست",
-        "slug": "radiologist"
-      },
-      {
-        "name": "تکنسین فوریت‌های پزشکی",
-        "slug": "emergency-medical-technician"
-      },
-      {
-        "name": "دندانساز",
-        "slug": "dental-technician"
-      },
-      {
-        "name": "کارشناس مدارک پزشکی",
-        "slug": "medical-records-expert"
-      },
-      {
-        "name": "اپتومتریست",
-        "slug": "optometrist"
-      },
-      {
-        "name": "پیراپزشک",
-        "slug": "paramedic"
-      },
-      {
-        "name": "طب سنتی",
-        "slug": "traditional-medicine"
-      },
-      {
-        "name": "شنوایی سنج",
-        "slug": "audiologist"
-      }
-    ]
-  },
-  {
-    "name": "عمران و معماری",
-    "slug": "civil-engineering-and-architecture",
-    "children": [
-      {
-        "name": "مهندس عمران",
-        "slug": "civil-engineer"
-      },
-      {
-        "name": "مهندس معماری",
-        "slug": "architectural-engineer"
-      },
-      {
-        "name": "معمار 3D کار",
-        "slug": "3d-architect"
-      },
-      {
-        "name": "نقشه بردار",
-        "slug": "surveyor"
-      },
-      {
-        "name": "تکنسین عمران",
-        "slug": "civil-technician"
-      },
-      {
-        "name": "طراح داخلی",
-        "slug": "interior-designer"
-      },
-      {
-        "name": "طراح دکوراسیون",
-        "slug": "decor-designer"
-      },
-      {
-        "name": "تکنسین معماری",
-        "slug": "architectural-technician"
-      },
-      {
-        "name": "اتوکد کار",
-        "slug": "autocad-operator"
-      }
-    ]
-  },
-  {
-    "name": "هنری و رسانه",
-    "slug": "art-and-media",
-    "children": [
-      {
-        "name": "کارشناس تولید محتوا",
-        "slug": "content-creation-expert"
-      },
-      {
-        "name": "مسئول تولید محتوا",
-        "slug": "content-creation-officer"
-      },
-      {
-        "name": "فتوشاپ‌کار",
-        "slug": "photoshop-expert"
-      },
-      {
-        "name": "گرافیست",
-        "slug": "graphic-designer"
-      },
-      {
-        "name": "تدوینگر",
-        "slug": "editor"
-      },
-      {
-        "name": "فیلمبردار",
-        "slug": "cameraman"
-      },
-      {
-        "name": "عکاس",
-        "slug": "photographer"
-      },
-      {
-        "name": "طراح چاپ",
-        "slug": "print-designer"
-      },
-      {
-        "name": "طراح 3D",
-        "slug": "3d-designer"
-      },
-      {
-        "name": "طراح لباس",
-        "slug": "fashion-designer"
-      },
-      {
-        "name": "بازیگر",
-        "slug": "actor"
-      },
-      {
-        "name": "طراح طلا و جواهر",
-        "slug": "gold-and-jewelry-designer"
-      },
-      {
-        "name": "کورل کار",
-        "slug": "corel-draw-operator"
-      },
-      {
-        "name": "انیماتور",
-        "slug": "animator"
-      },
-      {
-        "name": "صفحه بند و صفحه آرا",
-        "slug": "typesetter-and-page-layout"
-      },
-      {
-        "name": "طراح تیزر",
-        "slug": "teaser-designer"
-      },
-      {
-        "name": "نویسنده",
-        "slug": "writer"
-      },
-      {
-        "name": "گوینده و دوبلور",
-        "slug": "speaker-and-dubber"
-      },
-      {
-        "name": "ویراستار",
-        "slug": "editor-proofreader"
-      },
-      {
-        "name": "خبرنگار",
-        "slug": "reporter"
-      },
-      {
-        "name": "صدابردار",
-        "slug": "sound-recordist"
-      },
-      {
-        "name": "طراح فرش",
-        "slug": "carpet-designer"
-      },
-      {
-        "name": "گریمور",
-        "slug": "makeup-artist"
-      },
-      {
-        "name": "مستند ساز",
-        "slug": "documentary-maker"
-      }
-    ]
-  },
-  {
-    "name": "پیک و راننده",
-    "slug": "courier-and-driver",
-    "children": [
-      {
-        "name": "راننده پایه دو",
-        "slug": "class-2-driver"
-      },
-      {
-        "name": "تحصیلدار و کارپرداز",
-        "slug": "errand-runner-and-purchasing-agent"
-      },
-      {
-        "name": "راننده لیفتراک",
-        "slug": "forklift-driver"
-      },
-      {
-        "name": "مسئول توزیع",
-        "slug": "distribution-officer"
-      },
-      {
-        "name": "راننده وانت و نیسان",
-        "slug": "pickup-and-nissan-driver"
-      },
-      {
-        "name": "پیک موتوری",
-        "slug": "motorcycle-courier"
-      },
-      {
-        "name": "راننده پایه یک",
-        "slug": "class-1-driver"
-      },
-      {
-        "name": "راننده جرثقیل",
-        "slug": "crane-driver"
-      },
-      {
-        "name": "راننده بیل مکانیکی",
-        "slug": "excavator-driver"
-      },
-      {
-        "name": "راننده لودر",
-        "slug": "loader-driver"
-      },
-      {
-        "name": "راننده ماشین‌های راهسازی",
-        "slug": "road-construction-vehicle-driver"
-      },
-      {
-        "name": "راننده تراکتور",
-        "slug": "tractor-driver"
-      },
-      {
-        "name": "اپراتور تاور کرین",
-        "slug": "tower-crane-operator"
-      },
-      {
-        "name": "راننده دمپر",
-        "slug": "dumper-driver"
-      }
-    ]
-  },
-  {
-    "name": "مدیریتی",
-    "slug": "managerial",
-    "children": [
-      {
-        "name": "مدیر تولید",
-        "slug": "production-manager"
-      },
-      {
-        "name": "مدیر اداری",
-        "slug": "administrative-manager"
-      },
-      {
-        "name": "مدیر داخلی",
-        "slug": "internal-manager"
-      },
-      {
-        "name": "مدیر منابع انسانی",
-        "slug": "human-resources-manager"
-      },
-      {
-        "name": "مدیر",
-        "slug": "manager"
-      },
-      {
-        "name": "مدیر شعبه",
-        "slug": "branch-manager"
-      },
-      {
-        "name": "مدیر اجرایی",
-        "slug": "executive-manager"
-      },
-      {
-        "name": "مدیر پروژه",
-        "slug": "project-manager"
-      },
-      {
-        "name": "مدیر محصول",
-        "slug": "product-manager"
-      },
-      {
-        "name": "مدیر خدمات پس از فروش",
-        "slug": "after-sales-service-manager"
-      },
-      {
-        "name": "مدیر روابط عمومی",
-        "slug": "public-relations-manager"
-      }
-    ]
-  },
-  {
-    "name": "بازرگانی",
-    "slug": "commercial",
-    "children": [
-      {
-        "name": "کارشناس بازرگانی",
-        "slug": "commercial-expert"
-      },
-      {
-        "name": "مدیر بازرگانی",
-        "slug": "commercial-manager"
-      },
-      {
-        "name": "کارشناس گمرک و ترخیص کالا",
-        "slug": "customs-and-goods-clearance-expert"
-      }
-    ]
-  },
-  {
-    "name": "زبان‌های خارجی",
-    "slug": "foreign-languages",
-    "children": [
-      {
-        "name": "مدرس زبان انگلیسی",
-        "slug": "english-language-teacher"
-      },
-      {
-        "name": "مترجم انگلیسی",
-        "slug": "english-translator"
-      },
-      {
-        "name": "مدرس آلمانی",
-        "slug": "german-teacher"
-      },
-      {
-        "name": "مترجم آلمانی",
-        "slug": "german-translator"
-      },
-      {
-        "name": "مدرس فرانسه",
-        "slug": "french-teacher"
-      },
-      {
-        "name": "مترجم فرانسه",
-        "slug": "french-translator"
-      },
-      {
-        "name": "مترجم ترکی استانبولی",
-        "slug": "turkish-translator"
-      },
-      {
-        "name": "مدرس ترکی استانبولی",
-        "slug": "turkish-teacher"
-      },
-      {
-        "name": "مترجم عربی",
-        "slug": "arabic-translator"
-      },
-      {
-        "name": "مترجم چینی",
-        "slug": "chinese-translator"
-      },
-      {
-        "name": "مدرس زبان چینی",
-        "slug": "chinese-language-teacher"
-      },
-      {
-        "name": "مترجم روسی",
-        "slug": "russian-translator"
-      },
-      {
-        "name": "مدرس اسپانیایی",
-        "slug": "spanish-teacher"
-      },
-      {
-        "name": "مدرس عربی",
-        "slug": "arabic-teacher"
-      },
-      {
-        "name": "مدرس ایتالیایی",
-        "slug": "italian-teacher"
-      },
-      {
-        "name": "مترجم ایتالیایی",
-        "slug": "italian-translator"
-      },
-      {
-        "name": "مدرس روسی",
-        "slug": "russian-teacher"
-      },
-      {
-        "name": "مدرس نروژی",
-        "slug": "norwegian-teacher"
-      }
-    ]
-  },
-  {
-    "name": "آموزش",
-    "slug": "education",
-    "children": [
-      {
-        "name": "مربی مهد",
-        "slug": "kindergarten-teacher"
-      },
-      {
-        "name": "معلم",
-        "slug": "teacher"
-      },
-      {
-        "name": "کارشناس آموزش",
-        "slug": "training-expert"
-      },
-      {
-        "name": "مشاور آموزشی",
-        "slug": "educational-consultant"
-      },
-      {
-        "name": "مشاور تحصیلی",
-        "slug": "academic-consultant"
-      },
-      {
-        "name": "مدرس کامپیوتر",
-        "slug": "computer-instructor"
-      },
-      {
-        "name": "مربی ورزشی",
-        "slug": "sports-coach"
-      },
-      {
-        "name": "مدرس موسیقی",
-        "slug": "music-teacher"
-      },
-      {
-        "name": "مدرس نقاشی",
-        "slug": "painting-teacher"
-      },
-      {
-        "name": "مربی رانندگی",
-        "slug": "driving-instructor"
-      }
-    ]
-  },
-  {
-    "name": "تعمیرکار",
-    "slug": "repairer",
-    "children": [
-      {
-        "name": "تعمیرکار مکانیک",
-        "slug": "mechanical-repairer"
-      },
-      {
-        "name": "نقاش اتومبیل",
-        "slug": "car-painter"
-      },
-      {
-        "name": "نقاش صنعتی",
-        "slug": "industrial-painter"
-      },
-      {
-        "name": "تعمیر کار آسانسور",
-        "slug": "elevator-repairer"
-      },
-      {
-        "name": "باطری ساز",
-        "slug": "battery-repairer"
-      },
-      {
-        "name": "تعمیرکار مبل",
-        "slug": "furniture-repairer"
-      },
-      {
-        "name": "تعمیرکار لوازم خانگی",
-        "slug": "home-appliance-repairer"
-      },
-      {
-        "name": "صافکار",
-        "slug": "body-repairer"
-      },
-      {
-        "name": "تعمیرکار موبایل",
-        "slug": "mobile-repairer"
-      },
-      {
-        "name": "تعمیرکار پرینتر و ماشین‌های اداری",
-        "slug": "printer-and-office-machine-repairer"
-      },
-      {
-        "name": "تعمیرکار تعویض روغنی",
-        "slug": "oil-change-repairer"
-      }
-    ]
-  },
-  {
-    "name": "تحلیل، تحقیق و پژوهش",
-    "slug": "analysis-research-and-study",
-    "children": [
-      {
-        "name": "محقق و پژوهشگر",
-        "slug": "researcher-and-scholar"
-      },
-      {
-        "name": "تحلیلگر اطلاعات",
-        "slug": "data-analyst"
-      },
-      {
-        "name": "تحلیلگر کسب و کار",
-        "slug": "business-analyst"
-      },
-      {
-        "name": "پرسشگر",
-        "slug": "interviewer"
-      },
-      {
-        "name": "کارشناس BI",
-        "slug": "bi-expert"
-      },
-      {
-        "name": "تحلیلگر بورس",
-        "slug": "stock-market-analyst"
-      },
-      {
-        "name": "آمارگر",
-        "slug": "statistician"
-      }
-    ]
-  },
-  {
-    "name": "حقوقی و وکالت",
-    "slug": "legal-and-attorney",
-    "children": [
-      {
-        "name": "کارشناس امور قرارداد",
-        "slug": "contract-affairs-expert"
-      },
-      {
-        "name": "وکیل",
-        "slug": "lawyer"
-      },
-      {
-        "name": "مشاور حقوقی",
-        "slug": "legal-consultant"
-      },
-      {
-        "name": "کارآموز وکالت",
-        "slug": "law-intern"
-      },
-      {
-        "name": "قاضی",
-        "slug": "judge"
-      }
-    ]
-  },
-  {
-    "name": "خیاطی و نساجی",
-    "slug": "sewing-and-textile",
-    "children": [
-      {
-        "name": "خیاط",
-        "slug": "tailor"
-      },
-      {
-        "name": "چرخکار",
-        "slug": "sewing-machine-operator"
-      },
-      {
-        "name": "وسط‌کار پوشاک",
-        "slug": "apparel-middle-worker"
-      },
-      {
-        "name": "شابلون زن",
-        "slug": "stencil-maker"
-      },
-      {
-        "name": "اتوکار",
-        "slug": "ironer"
-      }
-    ]
-  },
-  {
-    "name": "آرایشگری",
-    "slug": "barbering",
-    "children": [
-      {
-        "name": "ناخن کار",
-        "slug": "nail-technician"
-      },
-      {
-        "name": "آرایشگر زنانه",
-        "slug": "female-hairdresser"
-      },
-      {
-        "name": "وردست آرایشگر",
-        "slug": "hairdresser-assistant"
-      },
-      {
-        "name": "آرایشگر مردانه",
-        "slug": "male-hairdresser"
-      },
-      {
-        "name": "اپیلاسیون کار",
-        "slug": "epilation-technician"
-      }
-    ]
-  },
-  {
-    "name": "سایر",
-    "slug": "other",
-    "children": [
-      {
-        "name": "حراست",
-        "slug": "security-guard"
-      },
-      {
-        "name": "سرپرست کارگاه",
-        "slug": "workshop-supervisor"
-      },
-      {
+    },
+    {
+        "name": "حسابداری و مالی",
+        "slug": "accounting-and-finance",
+        "children": [
+            {
+                "name": "حسابدار",
+                "slug": "accountant"
+            },
+            {
+                "name": "کمک حسابدار",
+                "slug": "assistant-accountant"
+            },
+            {
+                "name": "کارشناس ارشد حسابداری",
+                "slug": "senior-accountant"
+            },
+            {
+                "name": "کارشناس حسابداری",
+                "slug": "accountant-expert"
+            },
+            {
+                "name": "مدیر مالی",
+                "slug": "financial-manager"
+            },
+            {
+                "name": "منشی آشنا به حسابداری",
+                "slug": "secretary-familiar-with-accounting"
+            },
+            {
+                "name": "حسابرس",
+                "slug": "auditor"
+            },
+            {
+                "name": "کارشناس وصول مطالبات",
+                "slug": "debt-collection-expert"
+            },
+            {
+                "name": "مشاور مالی",
+                "slug": "financial-consultant"
+            },
+            {
+                "name": "حسابدار فروش",
+                "slug": "sales-accountant"
+            },
+            {
+                "name": "حسابدار مالیاتی",
+                "slug": "tax-accountant"
+            }
+        ]
+    },
+    {
+        "name": "اداری و دفتری",
+        "slug": "administrative-and-office",
+        "children": [
+            {
+                "name": "کارمند اداری",
+                "slug": "administrative-employee"
+            },
+            {
+                "name": "منشی",
+                "slug": "secretary"
+            },
+            {
+                "name": "مسئول دفتر",
+                "slug": "office-manager"
+            },
+            {
+                "name": "منشی مدیر عامل",
+                "slug": "ceo-secretary"
+            },
+            {
+                "name": "کارشناس ارتباط با مشتری",
+                "slug": "customer-relations-expert"
+            },
+            {
+                "name": "کارشناس منابع انسانی",
+                "slug": "human-resources-expert"
+            },
+            {
+                "name": "منشی مطب",
+                "slug": "clinic-secretary"
+            },
+            {
+                "name": "کارمند پذیرشگر",
+                "slug": "receptionist-employee"
+            },
+            {
+                "name": "کارمند آژانس مسافرتی",
+                "slug": "travel-agency-employee"
+            },
+            {
+                "name": "منشی آشنا به زبان انگلیسی",
+                "slug": "secretary-familiar-with-english"
+            },
+            {
+                "name": "کارمند آشنا به زبان انگلیسی",
+                "slug": "employee-familiar-with-english"
+            },
+            {
+                "name": "کارمند روابط عمومی",
+                "slug": "public-relations-employee"
+            },
+            {
+                "name": "کارشناس امور مهاجرت",
+                "slug": "immigration-affairs-expert"
+            },
+            {
+                "name": "اپراتور کامپیوتر",
+                "slug": "computer-operator"
+            },
+            {
+                "name": "تایپیست",
+                "slug": "typist"
+            },
+            {
+                "name": "کارمند بیمه",
+                "slug": "insurance-employee"
+            },
+            {
+                "name": "کارمند رزرویشن",
+                "slug": "reservation-employee"
+            }
+        ]
+    },
+    {
+        "name": "کارگر",
+        "slug": "worker",
+        "children": [
+            {
+                "name": "بسته بند",
+                "slug": "packer"
+            },
+            {
+                "name": "کارگر ساده",
+                "slug": "simple-worker"
+            },
+            {
+                "name": "آرماتور بند",
+                "slug": "packer-arm"
+            },
+            {
+                "name": "آبدارچی",
+                "slug": "teaboy"
+            },
+            {
+                "name": "نظافتچی",
+                "slug": "cleaner"
+            },
+            {
+                "name": "کارگر انبار",
+                "slug": "warehouse-worker"
+            },
+            {
+                "name": "نگهبان",
+                "slug": "guard"
+            },
+            {
+                "name": "سرایدار",
+                "slug": "janitor"
+            },
+            {
+                "name": "کارگر چاپ و صحافی",
+                "slug": "printing-and-binding-worker"
+            },
+            {
+                "name": "خانه‌دار هتل",
+                "slug": "hotel-housekeeper"
+            },
+            {
+                "name": "خدمتکار منزل",
+                "slug": "domestic-worker"
+            },
+            {
+                "name": "لابی من",
+                "slug": "lobby-man"
+            },
+            {
+                "name": "پارکبان",
+                "slug": "parking-attendant"
+            },
+            {
+                "name": "کارواش کار",
+                "slug": "car-wash-worker"
+            },
+            {
+                "name": "تراکت پخش کن",
+                "slug": "leaflet-distributor"
+            }
+        ]
+    },
+    {
+        "name": "هتل، رستوران و قنادی",
+        "slug": "hotel-restaurant-and-confectionery",
+        "children": [
+            {
+                "name": "مهماندار",
+                "slug": "host"
+            },
+            {
+                "name": "کانتر‌دار",
+                "slug": "counter-staff"
+            },
+            {
+                "name": "پذیرشگر رستوران",
+                "slug": "restaurant-receptionist"
+            },
+            {
+                "name": "آشپز",
+                "slug": "chef"
+            },
+            {
+                "name": "صندوقدار",
+                "slug": "cashier"
+            },
+            {
+                "name": "کارگر رستوران",
+                "slug": "restaurant-worker"
+            },
+            {
+                "name": "سالن کار",
+                "slug": "hall-worker"
+            },
+            {
+                "name": "گارسون",
+                "slug": "waiter"
+            },
+            {
+                "name": "باریستا",
+                "slug": "barista"
+            },
+            {
+                "name": "کافی‌من",
+                "slug": "coffee-man"
+            },
+            {
+                "name": "مدیر رستوران",
+                "slug": "restaurant-manager"
+            },
+            {
+                "name": "ظرف شوی",
+                "slug": "dishwasher"
+            },
+            {
+                "name": "پیتزا زن",
+                "slug": "pizza-maker"
+            },
+            {
+                "name": "ساندویچ زن",
+                "slug": "sandwich-maker"
+            },
+            {
+                "name": "قناد و شیرینی‌پز",
+                "slug": "confectioner-and-pastry-chef"
+            },
+            {
+                "name": "سالاد زن",
+                "slug": "salad-maker"
+            },
+            {
+                "name": "تخته کار",
+                "slug": "cutting-board-worker"
+            },
+            {
+                "name": "مدیر هتل",
+                "slug": "hotel-manager"
+            },
+            {
+                "name": "فر کار",
+                "slug": "oven-worker"
+            },
+            {
+                "name": "سرآشپز",
+                "slug": "head-chef"
+            }
+        ]
+    },
+    {
+        "name": "کارگر ماهر",
+        "slug": "skilled-worker",
+        "children": [
+            {
+                "name": "اپراتور تولید",
+                "slug": "production-operator"
+            },
+            {
+                "name": "اپراتور دستگاه",
+                "slug": "machine-operator"
+            },
+            {
+                "name": "مونتاژ کار",
+                "slug": "assembler"
+            },
+            {
+                "name": "جوشکار",
+                "slug": "welder"
+            },
+            {
+                "name": "جوشکار زیرآب",
+                "slug": "subcontractor-welder"
+            },
+            {
+                "name": "CNC کار",
+                "slug": "cnc-operator"
+            },
+            {
+                "name": "تراشکار",
+                "slug": "lathe-operator"
+            },
+            {
+                "name": "لوله کش",
+                "slug": "plumber"
+            },
+            {
+                "name": "برق کار صنعتی",
+                "slug": "industrial-electrician"
+            },
+            {
+                "name": "برقکار",
+                "slug": "electrician"
+            },
+            {
+                "name": "فرزکار",
+                "slug": "milling-machine-operator"
+            },
+            {
+                "name": "تزریق کار پلاستیک",
+                "slug": "plastic-injection-operator"
+            },
+            {
+                "name": "نصاب",
+                "slug": "installer"
+            },
+            {
+                "name": "MDF کار",
+                "slug": "mdf-worker"
+            },
+            {
+                "name": "کابینت ساز",
+                "slug": "cabinet-maker"
+            },
+            {
+                "name": "نجار",
+                "slug": "carpenter"
+            },
+            {
+                "name": "قالبساز",
+                "slug": "molder"
+            },
+            {
+                "name": "صحاف و چاپ",
+                "slug": "binder-and-printer"
+            },
+            {
+                "name": "پرس کار",
+                "slug": "press-operator"
+            },
+            {
+                "name": "مبل ساز",
+                "slug": "furniture-maker"
+            },
+            {
+                "name": "آهنگر",
+                "slug": "blacksmith"
+            },
+            {
+                "name": "نانوا",
+                "slug": "baker"
+            },
+            {
+                "name": "کارگر ماهر ساختمانی",
+                "slug": "skilled-construction-worker"
+            },
+            {
+                "name": "باغبان",
+                "slug": "gardener"
+            },
+            {
+                "name": "قصاب",
+                "slug": "butcher"
+            },
+            {
+                "name": "طلاساز",
+                "slug": "goldsmith"
+            },
+            {
+                "name": "کارگر ماهر گوشت و مرغ",
+                "slug": "skilled-meat-and-poultry-worker"
+            },
+            {
+                "name": "فلزکار",
+                "slug": "metal-worker"
+            },
+            {
+                "name": "ورق کار",
+                "slug": "sheet-metal-worker"
+            },
+            {
+                "name": "کارگر ماهر کیف و کفش",
+                "slug": "skilled-bag-and-shoe-worker"
+            },
+            {
+                "name": "بنا",
+                "slug": "builder"
+            },
+            {
+                "name": "شیشه بر",
+                "slug": "glass-cutter"
+            },
+            {
+                "name": "کاشی‌کار",
+                "slug": "tile-layer"
+            },
+            {
+                "name": "کناف کار",
+                "slug": "knauf-worker"
+            },
+            {
+                "name": "نقاش ساختمان",
+                "slug": "building-painter"
+            },
+            {
+                "name": "قالی باف",
+                "slug": "carpet-weaver"
+            },
+            {
+                "name": "گچ‌کار",
+                "slug": "plasterer"
+            }
+        ]
+    },
+    {
+        "name": "خرید، تدارکات و زنجیره تامین",
+        "slug": "purchasing-procurement-and-supply-chain",
+        "children": [
+            {
+                "name": "انباردار",
+                "slug": "warehouseman"
+            },
+            {
+                "name": "کارشناس خرید و تدارکات",
+                "slug": "purchasing-and-procurement-expert"
+            },
+            {
+                "name": "مدیر انبار",
+                "slug": "warehouse-manager"
+            },
+            {
+                "name": "کارشناس لجستیک",
+                "slug": "logistics-expert"
+            }
+        ]
+    },
+    {
+        "name": "صنایع و تولید",
+        "slug": "industries-and-production",
+        "children": [
+            {
+                "name": "کارشناس کنترل کیفی",
+                "slug": "quality-control-expert"
+            },
+            {
+                "name": "کارشناس برنامه ریزی",
+                "slug": "planning-expert"
+            },
+            {
+                "name": "کارشناس HSE",
+                "slug": "hse-expert",
+                "children": [
+                    { "name": "کارشناس بهداشت", "slug": "health-expert" },
+                    {"name": "کارشناس محیط زیست", "slug": "environment-expert"},
+                    {"name": "کارشناس ایمنی", "slug": "security-expert"}
+                ]
+            },
+            {
+                "name": "کارشناس کنترل پروژه",
+                "slug": "project-control-expert"
+            },
+            {
+                "name": "کارشناس تضمین کیفیت",
+                "slug": "quality-assurance-expert"
+            },
+            {
+                "name": "مدیر کنترل کیفی",
+                "slug": "quality-control-manager"
+            },
+            {
+                "name": "مدیر برنامه ریزی",
+                "slug": "planning-manager"
+            },
+            {
+                "name": "مدیر کارخانه",
+                "slug": "factory-manager"
+            },
+            {
+                "name": "مدیر تضمین کیفیت",
+                "slug": "quality-assurance-manager"
+            },
+            {
+                "name": "کارشناس ERP",
+                "slug": "erp-expert"
+            },
+            {
+                "name": "کارشناس ایزو",
+                "slug": "iso-expert"
+            },
+            {
+                "name": "کارشناس ابزار دقیق",
+                "slug": "precision-tool-expert"
+            },
+            {
+                "name": "کارشناس برق صنعتی",
+                "slug": "electrical-expert"
+            },
+            {
+                "name": "کارشناس برق قدرت",
+                "slug": "electrical-power-expert"
+            },
+            {
+                "name": "کارشناس ارشد مکانیک",
+                "slug": "advanced-mechanic-expert"
+            },
+            {
+                "name": "طراح صنعتی",
+                "slug": "manufacturing-engineer"
+            },
+            {
+                "name": "مهندس فرآیند",
+                "slug": "process-engineer"
+            },
+            {
+                "name": "متخصص نگهداری و تعمیرات",
+                "slug": "maintenance-expert"
+            },
+            {
+                "name": "تکنسین تجهیزات پنوماتیک",
+                "slug": "pneumatic-equipment-technician"
+            },
+            {
+                "name": "تکنسین تجهیزات هیدرولیک",
+                "slug": "hydraulic-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه سودرونیک",
+                "slug": "solder-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه پرس",
+                "slug": "press-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه لاستیک زنی قوطی",
+                "slug": "linear-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه نقطه جوش زن",
+                "slug": "point-equipment-technician"
+            },
+            {
+                "name": "تکنسین والس قوطی",
+                "slug": "linear-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه فلنچ",
+                "slug": "flange-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه چهارگوش کن قوطی",
+                "slug": "four-wire-switch-equipment-technician"
+            },
+            {
+                "name": "تکنسین دستگاه چاپ صنعتی",
+                "slug": "printing-equipment-technician"
+            }
+        ]
+    },
+    {
+        "name": "بازرسی تجهیزات صنعتی",
+        "slug": "inspection-of-manufacturing-equipment",
+        "children": [
+            {"name": "واحد بازرسی جوش و NDT ( تست های غیرمخرب)", "slug": "inspection-of-manufacturing-equipment"},
+            {"name": "واحد بازرسی تجهیزات بالابری و جرثقیل", "slug": "inspection-of-manufacturing-equipment"},
+            {"name": "واحد بازرسی بویلر و مخازن تحت فشار", "slug": "inspection-of-manufacturing-equipment"},
+            {"name": "واحد بازرسی تجهیزات ثابت و دوار", "slug": "inspection-of-manufacturing-equipment"},
+            {"name": "واحد بازرسی تجهیزات نفت و گاز و پتروشیمی", "slug": "inspection-of-manufacturing-equipment"}
+        ]
+    },
+    {
+        "name": "درمان، پزشکی و سلامت",
+        "slug": "treatment-medical-and-health",
+        "children": [
+            {
+                "name": "Med Rep",
+                "slug": "med-rep"
+            },
+            {
+                "name": "پرستار",
+                "slug": "nurse"
+            },
+            {
+                "name": "دستیار دندانپزشک",
+                "slug": "dental-assistant"
+            },
+            {
+                "name": "تکنسین داروخانه",
+                "slug": "pharmacy-technician"
+            },
+            {
+                "name": "نسخه پیچ",
+                "slug": "prescription-filler"
+            },
+            {
+                "name": "پزشک",
+                "slug": "physician"
+            },
+            {
+                "name": "روانشناس",
+                "slug": "psychologist"
+            },
+            {
+                "name": "مشاور پوست و مو",
+                "slug": "skin-and-hair-consultant"
+            },
+            {
+                "name": "اپراتور لیزر پزشکی",
+                "slug": "medical-laser-operator"
+            },
+            {
+                "name": "تکنسین آزمایشگاه",
+                "slug": "laboratory-technician"
+            },
+            {
+                "name": "بهیار",
+                "slug": "health-aid"
+            },
+            {
+                "name": "دستیار پزشک",
+                "slug": "physician-assistant"
+            },
+            {
+                "name": "نگهدار کودک و سالمند",
+                "slug": "child-and-elderly-caregiver"
+            },
+            {
+                "name": "ماساژور",
+                "slug": "masseur"
+            },
+            {
+                "name": "تکنسین اتاق عمل",
+                "slug": "operating-room-technician"
+            },
+            {
+                "name": "دامپزشک",
+                "slug": "veterinarian"
+            },
+            {
+                "name": "تکنسین بیهوشی",
+                "slug": "anesthesia-technician"
+            },
+            {
+                "name": "ماما",
+                "slug": "midwife"
+            },
+            {
+                "name": "داروساز",
+                "slug": "pharmacist"
+            },
+            {
+                "name": "دندانپزشک",
+                "slug": "dentist"
+            },
+            {
+                "name": "مشاور تغذیه",
+                "slug": "nutrition-consultant"
+            },
+            {
+                "name": "مددکار",
+                "slug": "social-worker"
+            },
+            {
+                "name": "فیزیوتراپ",
+                "slug": "physiotherapist"
+            },
+            {
+                "name": "تکنسین درمانی",
+                "slug": "medical-technician"
+            },
+            {
+                "name": "رادیولوژییست",
+                "slug": "radiologist"
+            },
+            {
+                "name": "تکنسین فوریت‌های پزشکی",
+                "slug": "emergency-medical-technician"
+            },
+            {
+                "name": "دندانساز",
+                "slug": "dental-technician"
+            },
+            {
+                "name": "کارشناس مدارک پزشکی",
+                "slug": "medical-records-expert"
+            },
+            {
+                "name": "اپتومتریست",
+                "slug": "optometrist"
+            },
+            {
+                "name": "پیراپزشک",
+                "slug": "paramedic"
+            },
+            {
+                "name": "طب سنتی",
+                "slug": "traditional-medicine"
+            },
+            {
+                "name": "شنوایی سنج",
+                "slug": "audiologist"
+            }
+        ]
+    },
+    {
+        "name": "عمران و معماری",
+        "slug": "civil-engineering-and-architecture",
+        "children": [
+            {
+                "name": "مهندس عمران",
+                "slug": "civil-engineer"
+            },
+            {
+                "name": "مهندس معماری",
+                "slug": "architectural-engineer"
+            },
+            {
+                "name": "معمار 3D کار",
+                "slug": "3d-architect"
+            },
+            {
+                "name": "نقشه بردار",
+                "slug": "surveyor"
+            },
+            {
+                "name": "تکنسین عمران",
+                "slug": "civil-technician"
+            },
+            {
+                "name": "طراح داخلی",
+                "slug": "interior-designer"
+            },
+            {
+                "name": "طراح دکوراسیون",
+                "slug": "decor-designer"
+            },
+            {
+                "name": "تکنسین معماری",
+                "slug": "architectural-technician"
+            },
+            {
+                "name": "اتوکد کار",
+                "slug": "autocad-operator"
+            }
+        ]
+    },
+    {
+        "name": "هنری و رسانه",
+        "slug": "art-and-media",
+        "children": [
+            {
+                "name": "کارشناس تولید محتوا",
+                "slug": "content-creation-expert"
+            },
+            {
+                "name": "مسئول تولید محتوا",
+                "slug": "content-creation-officer"
+            },
+            {
+                "name": "فتوشاپ‌کار",
+                "slug": "photoshop-expert"
+            },
+            {
+                "name": "گرافیست",
+                "slug": "graphic-designer"
+            },
+            {
+                "name": "تدوینگر",
+                "slug": "editor"
+            },
+            {
+                "name": "فیلمبردار",
+                "slug": "cameraman"
+            },
+            {
+                "name": "عکاس",
+                "slug": "photographer"
+            },
+            {
+                "name": "طراح چاپ",
+                "slug": "print-designer"
+            },
+            {
+                "name": "طراح 3D",
+                "slug": "3d-designer"
+            },
+            {
+                "name": "طراح لباس",
+                "slug": "fashion-designer"
+            },
+            {
+                "name": "بازیگر",
+                "slug": "actor"
+            },
+            {
+                "name": "طراح طلا و جواهر",
+                "slug": "gold-and-jewelry-designer"
+            },
+            {
+                "name": "کورل کار",
+                "slug": "corel-draw-operator"
+            },
+            {
+                "name": "انیماتور",
+                "slug": "animator"
+            },
+            {
+                "name": "صفحه بند و صفحه آرا",
+                "slug": "typesetter-and-page-layout"
+            },
+            {
+                "name": "طراح تیزر",
+                "slug": "teaser-designer"
+            },
+            {
+                "name": "نویسنده",
+                "slug": "writer"
+            },
+            {
+                "name": "گوینده و دوبلور",
+                "slug": "speaker-and-dubber"
+            },
+            {
+                "name": "ویراستار",
+                "slug": "editor-proofreader"
+            },
+            {
+                "name": "خبرنگار",
+                "slug": "reporter"
+            },
+            {
+                "name": "صدابردار",
+                "slug": "sound-recordist"
+            },
+            {
+                "name": "طراح فرش",
+                "slug": "carpet-designer"
+            },
+            {
+                "name": "گریمور",
+                "slug": "makeup-artist"
+            },
+            {
+                "name": "مستند ساز",
+                "slug": "documentary-maker"
+            }
+        ]
+    },
+    {
+        "name": "پیک و راننده",
+        "slug": "courier-and-driver",
+        "children": [
+            {
+                "name": "راننده پایه دو",
+                "slug": "class-2-driver"
+            },
+            {
+                "name": "تحصیلدار و کارپرداز",
+                "slug": "errand-runner-and-purchasing-agent"
+            },
+            {
+                "name": "راننده لیفتراک",
+                "slug": "forklift-driver"
+            },
+            {
+                "name": "مسئول توزیع",
+                "slug": "distribution-officer"
+            },
+            {
+                "name": "راننده وانت و نیسان",
+                "slug": "pickup-and-nissan-driver"
+            },
+            {
+                "name": "پیک موتوری",
+                "slug": "motorcycle-courier"
+            },
+            {
+                "name": "راننده پایه یک",
+                "slug": "class-1-driver"
+            },
+            {
+                "name": "راننده جرثقیل",
+                "slug": "crane-driver"
+            },
+            {
+                "name": "راننده جرثقیل سایدبوم",
+                "slug": "crane-driver-sideboom"
+            },
+            {
+                "name": "راننده بیل مکانیکی",
+                "slug": "excavator-driver"
+            },
+            {
+                "name": "راننده لودر",
+                "slug": "loader-driver"
+            },
+            {
+                "name": "راننده ماشین‌های راهسازی",
+                "slug": "road-construction-vehicle-driver"
+            },
+            {
+                "name": "راننده تراکتور",
+                "slug": "tractor-driver"
+            },
+            {
+                "name": "اپراتور تاور کرین",
+                "slug": "tower-crane-operator"
+            },
+            {
+                "name": "راننده دمپر",
+                "slug": "dumper-driver"
+            }
+        ]
+    },
+    {
+        "name": "مدیریتی",
+        "slug": "managerial",
+        "children": [
+            {
+                "name": "مدیر تولید",
+                "slug": "production-manager"
+            },
+            {
+                "name": "مدیر اداری",
+                "slug": "administrative-manager"
+            },
+            {
+                "name": "مدیر داخلی",
+                "slug": "internal-manager"
+            },
+            {
+                "name": "مدیر منابع انسانی",
+                "slug": "human-resources-manager"
+            },
+            {
+                "name": "مدیر",
+                "slug": "manager"
+            },
+            {
+                "name": "مدیر شعبه",
+                "slug": "branch-manager"
+            },
+            {
+                "name": "مدیر اجرایی",
+                "slug": "executive-manager"
+            },
+            {
+                "name": "مدیر پروژه",
+                "slug": "project-manager"
+            },
+            {
+                "name": "مدیر محصول",
+                "slug": "product-manager"
+            },
+            {
+                "name": "مدیر خدمات پس از فروش",
+                "slug": "after-sales-service-manager"
+            },
+            {
+                "name": "مدیر روابط عمومی",
+                "slug": "public-relations-manager"
+            }
+        ]
+    },
+    {
+        "name": "بازرگانی",
+        "slug": "commercial",
+        "children": [
+            {
+                "name": "کارشناس بازرگانی",
+                "slug": "commercial-expert"
+            },
+            {
+                "name": "مدیر بازرگانی",
+                "slug": "commercial-manager"
+            },
+            {
+                "name": "کارشناس گمرک و ترخیص کالا",
+                "slug": "customs-and-goods-clearance-expert"
+            }
+        ]
+    },
+    {
+        "name": "زبان‌های خارجی",
+        "slug": "foreign-languages",
+        "children": [
+            {
+                "name": "مدرس زبان انگلیسی",
+                "slug": "english-language-teacher"
+            },
+            {
+                "name": "مترجم انگلیسی",
+                "slug": "english-translator"
+            },
+            {
+                "name": "مدرس آلمانی",
+                "slug": "german-teacher"
+            },
+            {
+                "name": "مترجم آلمانی",
+                "slug": "german-translator"
+            },
+            {
+                "name": "مدرس فرانسه",
+                "slug": "french-teacher"
+            },
+            {
+                "name": "مترجم فرانسه",
+                "slug": "french-translator"
+            },
+            {
+                "name": "مترجم ترکی استانبولی",
+                "slug": "turkish-translator"
+            },
+            {
+                "name": "مدرس ترکی استانبولی",
+                "slug": "turkish-teacher"
+            },
+            {
+                "name": "مترجم عربی",
+                "slug": "arabic-translator"
+            },
+            {
+                "name": "مترجم چینی",
+                "slug": "chinese-translator"
+            },
+            {
+                "name": "مدرس زبان چینی",
+                "slug": "chinese-language-teacher"
+            },
+            {
+                "name": "مترجم روسی",
+                "slug": "russian-translator"
+            },
+            {
+                "name": "مدرس اسپانیایی",
+                "slug": "spanish-teacher"
+            },
+            {
+                "name": "مدرس عربی",
+                "slug": "arabic-teacher"
+            },
+            {
+                "name": "مدرس ایتالیایی",
+                "slug": "italian-teacher"
+            },
+            {
+                "name": "مترجم ایتالیایی",
+                "slug": "italian-translator"
+            },
+            {
+                "name": "مدرس روسی",
+                "slug": "russian-teacher"
+            },
+            {
+                "name": "مدرس نروژی",
+                "slug": "norwegian-teacher"
+            }
+        ]
+    },
+    {
+        "name": "آموزش",
+        "slug": "education",
+        "children": [
+            {
+                "name": "مربی مهد",
+                "slug": "kindergarten-teacher"
+            },
+            {
+                "name": "معلم",
+                "slug": "teacher"
+            },
+            {
+                "name": "کارشناس آموزش",
+                "slug": "training-expert"
+            },
+            {
+                "name": "مشاور آموزشی",
+                "slug": "educational-consultant"
+            },
+            {
+                "name": "مشاور تحصیلی",
+                "slug": "academic-consultant"
+            },
+            {
+                "name": "مدرس کامپیوتر",
+                "slug": "computer-instructor"
+            },
+            {
+                "name": "مربی ورزشی",
+                "slug": "sports-coach"
+            },
+            {
+                "name": "مدرس موسیقی",
+                "slug": "music-teacher"
+            },
+            {
+                "name": "مدرس نقاشی",
+                "slug": "painting-teacher"
+            },
+            {
+                "name": "مربی رانندگی",
+                "slug": "driving-instructor"
+            }
+        ]
+    },
+    {
+        "name": "تعمیرکار",
+        "slug": "repairer",
+        "children": [
+            {
+                "name": "تعمیرکار مکانیک",
+                "slug": "mechanical-repairer"
+            },
+            {
+                "name": "نقاش اتومبیل",
+                "slug": "car-painter"
+            },
+            {
+                "name": "نقاش صنعتی",
+                "slug": "industrial-painter"
+            },
+            {
+                "name": "تعمیر کار آسانسور",
+                "slug": "elevator-repairer"
+            },
+            {
+                "name": "باطری ساز",
+                "slug": "battery-repairer"
+            },
+            {
+                "name": "تعمیرکار مبل",
+                "slug": "furniture-repairer"
+            },
+            {
+                "name": "تعمیرکار لوازم خانگی",
+                "slug": "home-appliance-repairer"
+            },
+            {
+                "name": "صافکار",
+                "slug": "body-repairer"
+            },
+            {
+                "name": "تعمیرکار موبایل",
+                "slug": "mobile-repairer"
+            },
+            {
+                "name": "تعمیرکار پرینتر و ماشین‌های اداری",
+                "slug": "printer-and-office-machine-repairer"
+            },
+            {
+                "name": "تعمیرکار تعویض روغنی",
+                "slug": "oil-change-repairer"
+            }
+        ]
+    },
+    {
+        "name": "تحلیل، تحقیق و پژوهش",
+        "slug": "analysis-research-and-study",
+        "children": [
+            {
+                "name": "محقق و پژوهشگر",
+                "slug": "researcher-and-scholar"
+            },
+            {
+                "name": "تحلیلگر اطلاعات",
+                "slug": "data-analyst"
+            },
+            {
+                "name": "تحلیلگر کسب و کار",
+                "slug": "business-analyst"
+            },
+            {
+                "name": "پرسشگر",
+                "slug": "interviewer"
+            },
+            {
+                "name": "کارشناس BI",
+                "slug": "bi-expert"
+            },
+            {
+                "name": "تحلیلگر بورس",
+                "slug": "stock-market-analyst"
+            },
+            {
+                "name": "آمارگر",
+                "slug": "statistician"
+            }
+        ]
+    },
+    {
+        "name": "حقوقی و وکالت",
+        "slug": "legal-and-attorney",
+        "children": [
+            {
+                "name": "کارشناس امور قرارداد",
+                "slug": "contract-affairs-expert"
+            },
+            {
+                "name": "وکیل",
+                "slug": "lawyer"
+            },
+            {
+                "name": "مشاور حقوقی",
+                "slug": "legal-consultant"
+            },
+            {
+                "name": "کارآموز وکالت",
+                "slug": "law-intern"
+            },
+            {
+                "name": "قاضی",
+                "slug": "judge"
+            }
+        ]
+    },
+    {
+        "name": "خیاطی و نساجی",
+        "slug": "sewing-and-textile",
+        "children": [
+            {
+                "name": "خیاط",
+                "slug": "tailor"
+            },
+            {
+                "name": "چرخکار",
+                "slug": "sewing-machine-operator"
+            },
+            {
+                "name": "وسط‌کار پوشاک",
+                "slug": "apparel-middle-worker"
+            },
+            {
+                "name": "شابلون زن",
+                "slug": "stencil-maker"
+            },
+            {
+                "name": "اتوکار",
+                "slug": "ironer"
+            }
+        ]
+    },
+    {
+        "name": "آرایشگری",
+        "slug": "barbering",
+        "children": [
+            {
+                "name": "ناخن کار",
+                "slug": "nail-technician"
+            },
+            {
+                "name": "آرایشگر زنانه",
+                "slug": "female-hairdresser"
+            },
+            {
+                "name": "وردست آرایشگر",
+                "slug": "hairdresser-assistant"
+            },
+            {
+                "name": "آرایشگر مردانه",
+                "slug": "male-hairdresser"
+            },
+            {
+                "name": "اپیلاسیون کار",
+                "slug": "epilation-technician"
+            }
+        ]
+    },
+    {
         "name": "بازرس",
-        "slug": "inspector"
-      },
-      {
-        "name": "مشاور املاک",
-        "slug": "real-estate-consultant"
-      },
-      {
-        "name": "پشتیبان دستگاه کارتخوان",
-        "slug": "pos-device-support"
-      },
-      {
-        "name": "آتش نشان",
-        "slug": "firefighter"
-      },
-      {
-        "name": "غواص و غریق نجات",
-        "slug": "diver-and-lifeguard"
-      },
-      {
-        "name": "مهماندار هواپیما",
-        "slug": "flight-attendant"
-      }
-    ]
-  }
+        "slug": "inspector",
+        "children":[
+            {
+                "name": "بازرس جوش",
+                "slug": "inspection-welder"
+            },
+            {
+                "name": "بازرس تست های غیر مخرب",
+                "slug": "inspection-non-destructive"
+            }
+        ]
+    },
+    {
+        "name": "سایر",
+        "slug": "other",
+        "children": [
+            {
+                "name": "حراست",
+                "slug": "security-guard"
+            },
+            {
+                "name": "سرپرست کارگاه",
+                "slug": "workshop-supervisor"
+            },
+            {
+                "name": "مشاور املاک",
+                "slug": "real-estate-consultant"
+            },
+            {
+                "name": "پشتیبان دستگاه کارتخوان",
+                "slug": "pos-device-support"
+            },
+            {
+                "name": "آتش نشان",
+                "slug": "firefighter"
+            },
+            {
+                "name": "غواص و غریق نجات",
+                "slug": "diver-and-lifeguard"
+            },
+            {
+                "name": "مهماندار هواپیما",
+                "slug": "flight-attendant"
+            }
+        ]
+    }
 ]
